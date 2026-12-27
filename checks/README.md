@@ -1,6 +1,6 @@
 # Reproducible checks
 
-Run the scripts from the repository root with Python 3.9 or later and assertions enabled. They use only the standard library.
+Run the scripts from the repository root with Python 3.9 or later and assertions enabled. The finite checks use only the standard library. The optional Hamiltonian calculation for Evaluation 004 also uses NumPy and SciPy.
 
 | Reading | What the script checks | Run |
 | --- | --- | --- |
@@ -8,8 +8,10 @@ Run the scripts from the repository root with Python 3.9 or later and assertions
 | [001 · Schiller](../evaluations/001-schiller.md) | Rotation classes, extensions, joint counts and π bounds | `python3 checks/check_001.py` |
 | [002 · Marr](../evaluations/002-marr.md) | Continuation, five places, circuit modes and nine roles | `python3 checks/check_002.py` |
 | [003 · Nielsen](../evaluations/003-nielsen.md) | Hopf projections, winding counts, joint phase measurements and event order | `python3 checks/check_003.py` |
+| [004 · Hutchison](../evaluations/004-hutchison.md) | Clock readings, instruction order, finite baths and orbital recoil | `python3 checks/check_004.py` |
+| [004 · Direct clock simulation](004-hutchison.md) | Full Hamiltonian evolution and the proposed five-in-eight test | `python3 checks/clock_hamiltonian.py` |
 
-[Evaluation 002](002-marr.md) and [Evaluation 003](003-nielsen.md) include separate notes on the derivations and the scope of the checks.
+[Evaluation 002](002-marr.md), [Evaluation 003](003-nielsen.md) and [Evaluation 004](004-hutchison.md) include separate notes on the derivations and the scope of the checks.
 
 ## Series introduction
 

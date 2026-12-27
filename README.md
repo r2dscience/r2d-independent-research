@@ -72,6 +72,10 @@ When can a record carry the next operation, and how does the act of connecting t
 
 Can a joint measurement reveal a phase difference hidden in both individual readings?
 
+[004 · Can a clock remember the calculation?](evaluations/004-hutchison.md) · **Luke Hutchison** · [PDF](print/R2D-Evaluation-004-Hutchison.pdf)
+
+Can a blank qubit reveal which of two programs ran when both give the same answer?
+
 [Counting foundations](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md) · [Evaluation template](TEMPLATE.md) · [Reproducible checks](checks/README.md)
 
 <!-- page -->

@@ -1,0 +1,13 @@
+§§4,6  All 2,046 binary words of lengths 1..10: fixed and moving classes agree.
+§5     m=1: signs 1 and 1, common 1, joint 2, words 2.
+§5     m=2: signs 4 and 2, common 2, joint 3, words 6.
+§5     m=3: signs 10 and 10, common 1, joint 20, words 20.
+§§2,5  17,576 balanced words through length 16 checked.
+§§7,8  Exact two-site bounds through K=64 and mixture/time grids checked.
+§9     Six bath spectra and class sizes 1..12: rank and weight tests agree.
+§10    163,466 permutations over nine partitions and four bath preparations checked.
+§11    41 impulses: energy, linear and angular momentum checked. Three report counts agree.
+All exact finite checks passed.
+Direct Hamiltonians passed: 10 and 160 dimensions, six schedules, four times.
+Interior clock classes: 3 fixed, 6 moving. All endpoint columns verified.
+Halfway: 5/8 optimal success. Changing the blank reverses the favored outcome.
