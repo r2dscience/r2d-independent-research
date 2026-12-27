@@ -1,6 +1,20 @@
-# Checks for Evaluation 001
+# Reproducible checks
 
-Run `python3 checks/check_001.py` from the project root with Python 3.9 or later and assertions enabled. Only the standard library is used.
+Run the scripts from the repository root with Python 3.9 or later and assertions enabled. They use only the standard library.
+
+| Reading | What the script checks | Run |
+| --- | --- | --- |
+| [Series introduction](../README.md) | One bit about the valve request, kit choice and the six pairs | `python3 checks/check_introduction.py` |
+| [001 · Schiller](../evaluations/001-schiller.md) | Rotation classes, extensions, joint counts and π bounds | `python3 checks/check_001.py` |
+| [002 · Marr](../evaluations/002-marr.md) | Continuation, five places, circuit modes and nine roles | `python3 checks/check_002.py` |
+
+[Evaluation 002 has its own derivations, sources and scope notes.](002-marr.md)
+
+## Series introduction
+
+The [repair example](check_introduction.py) assigns equal weight to all four requests. Each message identifies a pair of requests. Knowing the line lets the crew choose the right kit every time. Knowing the valve number alone leaves its best success rate at one half. With a universal kit, either message still gives one bit about the request, and the choice of kit requires none.
+
+## Checks for Evaluation 001
 
 The [evaluation](../evaluations/001-schiller.md) refers to the December 25, 2026 manuscript supplied as `tinytheory23.pdf` (41 pages). The author's [project page](https://www.motionmountain.net/quantumgravity.html) provides broader context. The author's manuscript is not redistributed here.
 
