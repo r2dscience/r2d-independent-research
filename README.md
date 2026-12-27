@@ -6,27 +6,31 @@
 
 R²D is a framework for counting possibilities. It starts with a whole and counts the different ways that whole can be realized. The whole can itself count as one possibility within a larger whole. This **recursive counting** is unitless and dimensionless. It requires no particular geometry and no particular way of recording information.
 
-That freedom makes R²D useful for evaluating independent research in physics. It neither requires nor rules out any physical theory in advance. This project uses the same counting framework to show what each theory explains, where different theories agree and which observations could tell them apart.
+AI has dramatically increased our capacity to develop alternative mathematical descriptions of nature. This proliferation of physical theories gives us an unprecedented opportunity to discover **what stays the same when we replace one description with another.**
+
+This project uses R²D to compare these theories without assuming the geometry or physical interpretation of any one of them. Each evaluation identifies what a theory preserves, what it introduces and what it leaves unresolved. The larger goal is to discover **what every successful description of nature must preserve.**
 
 [Read the evaluations](#evaluations) · [Introduction in PDF](print/R2D-Independent-Research.pdf) · [R²D canon](https://r2dscience.github.io/r2d-canon-publication/)
 
-### Why I started this project
+### Why R²D?
 
-An investigator can spend years developing a theory, publish it and still have no idea whether anyone has worked through the argument. I started this series to give independent researchers the kind of feedback I would want on my own work.
+R²D stands for *Recursively Realized Distinguishability*. It is **geometry-agnostic** because we can count the possibilities before assigning them shapes, distances or directions. It is **information-agnostic** because what counts as different is defined before anyone records that difference as a symbol or a bit.
 
-I want to know which result another scientist can reproduce, which assumption matters most and what experiment would put it to the test. A useful evaluation gives the author something to work with even where we disagree.
+The counting framework neither requires nor rules out any physical theory in advance. A familiar geometry and a newly proposed one have equal standing.
 
-### What different theories can have in common
+Two theories can picture nature very differently and still agree on what can change while a result stays the same. A relationship that survives a change of description is called an *invariant*.
 
-Two theories can picture nature very differently and still agree on what can change while the result stays the same.
+### What we can discover together
 
-R²D stands for *Recursively Realized Distinguishability*. It is **geometry-agnostic** because we can count the possibilities before assigning them shapes, distances or directions. It is **information-agnostic** because what counts as different is defined before anyone records that difference as a symbol or a bit. Geometry and information are two ways of describing the underlying count.
+Each investigator may believe they are discovering the fundamental geometry of nature. Where their claims contradict one another, they cannot all be right. Collectively, they may be discovering something more fundamental than geometry itself.
 
-A familiar geometry and a newly proposed one have equal standing at the start of an evaluation. What matters is how each accounts for what we observe and what it leads us to expect next.
+**The multiplicity of theories is itself a resource for scientific discovery.**
 
 <!-- page -->
 
 ## What an evaluation gives its author
+
+An investigator can spend years developing a theory, publish it and still have no idea whether anyone has worked through the argument. I started this series to give independent researchers the kind of feedback I would want on my own work.
 
 I came to this work through muscle biophysics. I can study a single molecular motor in great detail and still have to explain how a muscle sustains force. That experience shapes the question I bring to each theory. What does the whole require of the parts?
 
@@ -120,6 +124,8 @@ Place the labels around a circle. The lines $AC$ and $BD$ cross. Put the same la
 
 I lost the crossing. I kept every choice. I even kept the three ways of dividing the four labels into complementary pairs.
 
+Imagine that two investigators made these drawings independently. The second could write to the first, “I can keep all six of your choices and remove the crossing.”
+
 The circle makes cyclic order visible. A regular tetrahedron makes all six distances equal. If I claim that something happens at the crossing, I owe you a way to distinguish that occurrence.
 
 ### Why so many pictures of nature?
@@ -162,4 +168,4 @@ At four places, $m=2$ and $B_2=6$. The bounds are $28/9$ and $32/9$. As the coun
 
 [Addendum 206](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-206-pi-before-geometry.md) shows how reversible exchanges of the two readings select a disk. The count supplies a coefficient. The permitted changes of reference select a geometry. Repeated planetary returns make an ellipse readable. Retaining two separately replaceable recurrence marks gives a richer [Hopf representation](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-209-recursive-orbital-replacement-and-the-hopf-fibration.md).
 
-This is the distinction I look for in every evaluation. How much of the result follows from what was counted, and how much depends on the physical picture the investigator chose?
+In each evaluation I ask how much of the result follows from what was counted and how much depends on the physical picture the investigator chose. An independent researcher who recovers that result from a different geometry gives us a way to test the answer.
