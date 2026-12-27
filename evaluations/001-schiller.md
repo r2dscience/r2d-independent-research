@@ -2,13 +2,15 @@
 
 *Closure, entropy and mass in Christoph Schiller’s strand model*
 
-**Josh E. Baker** · Evaluation 001 · December 26, 2026
+**Josh E. Baker** · Evaluation 001 · December 26, 2026 · Revised December 27, 2026
 
 **Work evaluated.** Christoph Schiller, *Testing a single law that yields general relativity, particle physics, and thermodynamics*, manuscript dated December 25, 2026, 41 pages. All page, figure and equation references below refer to this version. [Author's account of the model](https://www.motionmountain.net/quantumgravity.html).
 
-On page 27, Schiller invites a challenge to the assumptions of his proposed law. I take up that invitation for selected arguments, beginning with a result I would keep even if I never saw a strand.
+On page 27, Schiller invites a challenge to the assumptions of his proposed law. I begin with a question his drawing makes unusually clear. What has to return before we can say that a rotation is complete?
 
-His horizon calculation turns two alternatives into an average of $e$ by admitting successively rarer crossings. I obtain the same series by counting how many ways a record can be extended. The correspondence gives us a precise test of what a crossing would have to count.
+In R²D, all geometries are projections of the same underlying counting structure. **Schiller’s strand geometry and the conventional spinor representation are equally legitimate.** The strands let us see the role of the surroundings in a comparison that a spinor records as a relative sign.
+
+Schiller’s horizon calculation offers a second comparison. He obtains an average of $e$ from successively rarer crossings. I recover the same series by counting how many ways a record can be extended.
 
 ## 1. What returns after a complete rotation?
 
@@ -16,7 +18,7 @@ Schiller's strands are nonmaterial, have Planck radius and extend to the cosmolo
 
 Consider the upper illustration in Figure 1. Turn the core once. Its orientation returns. With the distant attachments fixed, the tethers retain a distinction. After two turns they can be restored while keeping the core's final orientation fixed.
 
-**The achievement of the drawing is that I can see two different answers to the question “Has it returned?”**
+**The core has returned. Has its relation to the surroundings returned?**
 
 In Recursively Realized Distinguishability (R²D), an enclosing boundary defines which differences survive a replacement. For $L$ binary places in the rotational representation of [Addendum 129](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-129-spinorial-sign-reversal-as-boundary-relative-closure.md), the two returns obey
 
@@ -24,9 +26,9 @@ $$
 U(2\pi)=(-1)^L I,\qquad U(4\pi)=I.
 $$
 
-For odd $L$, a comparison with an unrotated alternative can reveal the sign. If I rotate the entire tether arrangement together, I have changed the reference and removed the relative twist. This is why specifying what stays fixed is essential.
+For odd $L$, compare the spinor with an unrotated reference. One turn reverses the relative sign. Two turns restore it. Schiller’s tethers preserve the same distinction between odd and even numbers of complete turns. If the attachments turn with the core, there is no relative twist.
 
-The belt construction represents that dependence beautifully. Identifying the distant reference with the cosmological horizon is a further physical claim. R²D places organizing priority with the enclosing relation. The tethers give that relation a particularly vivid geometry. The question for the model is what further observation would distinguish a physical tether from another realization of the same relative return.
+The spinor gives a compact rule for the sign. The tethers show what must stay fixed for the comparison to have meaning. The two-turn return alone leaves the physical reference open. What observation would identify it with the cosmological horizon, as Schiller proposes?
 
 <!-- page -->
 
@@ -200,7 +202,7 @@ A useful further test would keep this algebra fixed and vary the allowed couplin
 
 ### Assessment
 
-I would begin our exchange with the two-ring calculation. If the geometry forces the three equal classes, we learn why the factorial appears. If it assigns different weights, we can test the predicted fraction directly.
+Schiller’s rings prompted me to look for the individual terms of the factorial series in the binary count. The correspondence gives us a question to take back to the weave. Of the records that succeed at ring one, what makes exactly one in three succeed at ring two?
 
 **That is the value of Schiller's geometry. It tells us where to look for a distinction that the count alone leaves open.**
 

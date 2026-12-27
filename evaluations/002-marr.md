@@ -2,7 +2,7 @@
 
 *R. Wade H. Marr on state, recursive composition and physical participation*
 
-**Josh E. Baker** · Evaluation 002 · December 27, 2026
+**Josh E. Baker** · Evaluation 002 · December 27, 2026 · Revised edition
 
 Two preparations of an ideal circuit with an inductor and a capacitor (an LC circuit) have exactly the same charge and stored energy. A quarter of a cycle later, their charges differ. At half a cycle from the start, the charges agree. I can sample every half-cycle for as long as I like and predict every reading exactly. Would I trust the same record a quarter-cycle from now?
 
@@ -12,9 +12,11 @@ Marr gives the answer in [*A State Is What the Next Operation Needs*](https://ze
 
 Changing what we ask of a record changes what it must retain. In [*From Closure to Composition*](https://zenodo.org/records/22797747), Marr proves a criterion for carrying an operation through such a record. He also constructs a circuit in which the act of connecting a third resonator changes which distinctions the next operation requires.
 
-## 1. What changed in this evaluation?
+## 1. What survives a change of description?
 
-My first reading of *From Availability to Projection* ended by asking which substitutions a further operation must refuse. Marr has already given the deterministic answer. It coincides with a specific application of R²D’s continuation theorem. The more interesting question now is how a physical enclosure selects the distinctions that must survive.
+**Marr’s geometry is as legitimate as the conventional vector description of electromagnetism.** In R²D, all geometries are projections of the same underlying counting structure. The conventional description displays the electric and magnetic fields separately. Marr brings them together in one expression. Can we recover both fields and all four of Maxwell’s equations in empty space?
+
+My first reading of *From Availability to Projection* ended by asking which substitutions a further operation must refuse. Marr’s deterministic answer coincides with a specific application of R²D’s continuation theorem. The question now is how a physical enclosure selects the distinctions that must survive.
 
 In [*We’ve Been Counting Backward*](https://r2dscience.github.io/r2d-canon-publication/introduction/), I call it an epiphenomenological (EP) projection error to give the reconstruction of an organizing relation causal priority over that relation. A perfectly predictive record can tempt us into precisely this error. The circuit makes it tangible. Knowing every sampled charge supplies no current to a third resonator.
 
@@ -212,7 +214,7 @@ $$
 
 Three is the unique positive dimension. In four dimensions, four independent directions could still be represented faithfully among six independent plane elements. Two would remain outside that image. Marr explicitly excludes this surplus (p. 7).
 
-R²D is geometry-agnostic. It gives conventional spatial geometry and Marr’s projection equal standing. The open question is which enclosing requirement selects oriented pairs for containment and calls for every such degree of freedom to participate.
+Marr’s geometry makes the choice of three dimensions a question we can investigate. Which enclosing requirement selects oriented pairs for containment and requires every independent plane element to participate?
 
 <!-- page -->
 
@@ -249,7 +251,7 @@ $$
 
 All three differ. This changes the operation. Rebracketing the original product could never do it. Together $P$ and $X_{ij}=e_i u(Ie_j)$ recover every record, and any record sufficient for this new comparison must distinguish the three diagonal cases.
 
-**Marr’s unified field preserves precisely the distinction that would be lost if we kept only the product.** We can now ask which of these distinctions the next step in Marr’s own traversal requires.
+**The ordered pair and Marr’s unified field distinguish the same nine choices.** My product comparison merges three of them. It shows why the distinction between the two parts of Marr’s field matters. Which choices must the next step in his traversal distinguish?
 
 <!-- page -->
 
@@ -380,6 +382,8 @@ The products require matched units and a nonzero denominator. Marr leaves genera
 I would begin with the two connections in §6 of this evaluation. Hold the initial child mode fixed. Specify the four readouts at one Address, the calibration and the required return independently. Does the selected comparison distinguish the connection that preserves the child mode from the one that excites its complement? If the ratio is the same in both cases, which additional relation supplies the distinction? A scalar match by itself establishes no such guarantee.
 
 ### Where the two accounts separate
+
+In Marr’s $F=E+IB$, the vector part gives $E$ and multiplying the bivector part by $-I$ gives $B$. With his orientation and normalization, all four source-free Maxwell equations survive the change of representation (§11). What selects this particular coupling between the fields?
 
 For Marr, further physical organization differentiates within the electromagnetic projection (FAP, §§10, 12). For R²D the common foundation is enclosing multiplicity. [Addendum 149, §§5–10](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-149-electric-and-magnetic-reads-of-reciprocal-constraint-possibility-propagation.md) derives paired differences for a traveling count pattern. It requires a transverse assignment and calibration for an electromagnetic reading and leaves the full three-dimensional dynamics open.
 

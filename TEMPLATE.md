@@ -6,11 +6,20 @@
 
 **Work evaluated.** [Authors, full title, version, date, public source and exact pages or equations.] Identify the result under review and any claims outside the scope of this reading.
 
+**Standing of the geometries.** In the opening, name the investigator’s geometry and the conventional description of the same phenomenon. State the [R²D position](README.md) in terms specific to the work. All geometries, including conventional ones and those used in R²D, are equally legitimate projections of the same underlying counting structure. Multiplicity is prior to geometry. Give one concrete reason to examine this investigator’s projection.
+
 ## 1. What did the investigator discover?
 
 Open with the strongest result you would retain even if your interpretation of the proposal changed. Reconstruct the question, definitions, assumptions and result in the author's language. Distinguish an illustration from an observation. Give a concrete worked example.
 
-## 2. Which distinctions does this geometry preserve?
+## 2. What does each geometry reveal, and what survives the change?
+
+Hold the physical question and reference fixed. Compare the investigator’s geometry with the conventional one in both directions. Apply the same test to any geometric representation introduced by the evaluator.
+
+- **What does each reveal?** Identify a distinction or relationship that becomes easier to see in each description.
+- **What does each obscure?** Show whether a distinction can be recovered from the reading. If it is lost, exhibit two records the reading merges. If it remains recoverable, show how.
+- **What remains invariant?** State exactly what survives the change of geometry. Give the correspondence and its limits. If the shared reading is trivial, say so.
+- **What does each introduce?** Identify any extra structure, calibration or physical interpretation and explain how to test whether the phenomenon requires it.
 
 Name the common boundary. Define a complete admitted record, a replacement that preserves its reading, the unit counted once and the rule for combining records. Give the corresponding R²D count and link to the relevant canon section. Identify every condition you added.
 
@@ -34,7 +43,7 @@ Specify whether the result matches one coefficient, an entire family of readings
 
 ## 4. Where do the descriptions separate?
 
-Hold the shared reading fixed. Vary one proposed condition or produce two complete records. Show the first difference. Apply this challenge to the R²D reading as well. If there is no observable difference in the defined domain, record that result.
+Hold the shared reading fixed. Vary one proposed condition or produce two complete records. Show the first difference. Apply this challenge to conventional physics, the investigator’s proposal and the R²D reading on equal terms. If there is no observable difference in the defined domain, record that result.
 
 ## 5. What would change this assessment?
 
