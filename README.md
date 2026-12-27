@@ -1,10 +1,62 @@
 # R²D Evaluations of Independent Research
 
-*One bit of what?*
+*A common basis for comparing physical theories*
 
 **Josh E. Baker** · Series introduction · Revised December 27, 2026
 
+R²D is a framework for counting possibilities. It starts with a whole and counts the different ways that whole can be realized. The whole can itself count as one possibility within a larger whole. This **recursive counting** is unitless and dimensionless. It requires no particular geometry and no particular way of recording information.
+
+That freedom makes R²D useful for evaluating independent research in physics. It neither requires nor rules out any physical theory in advance. This project uses the same counting framework to show what each theory explains, where different theories agree and which observations could tell them apart.
+
 [Read the evaluations](#evaluations) · [Introduction in PDF](print/R2D-Independent-Research.pdf) · [R²D canon](https://r2dscience.github.io/r2d-canon-publication/)
+
+### Why I started this project
+
+An investigator can spend years developing a theory, publish it and still have no idea whether anyone has worked through the argument. I started this series to give independent researchers the kind of feedback I would want on my own work.
+
+I want to know which result another scientist can reproduce, which assumption matters most and what experiment would put it to the test. A useful evaluation gives the author something to work with even where we disagree.
+
+### What different theories can have in common
+
+Two theories can picture nature very differently and still agree on what can change while the result stays the same.
+
+R²D stands for *Recursively Realized Distinguishability*. It is **geometry-agnostic** because we can count the possibilities before assigning them shapes, distances or directions. It is **information-agnostic** because what counts as different is defined before anyone records that difference as a symbol or a bit. Geometry and information are two ways of describing the underlying count.
+
+A familiar geometry and a newly proposed one have equal standing at the start of an evaluation. What matters is how each accounts for what we observe and what it leads us to expect next.
+
+<!-- page -->
+
+## What an evaluation gives its author
+
+I came to this work through muscle biophysics. I can study a single molecular motor in great detail and still have to explain how a muscle sustains force. That experience shapes the question I bring to each theory. What does the whole require of the parts?
+
+### How I read a proposal
+
+**Reconstruct the result.** I start with the author’s question, use the author’s own terms and work through a specific result so the reader can check it.
+
+**Compare the counts.** I ask what counts as one, which alternatives can replace each other and which can occur together. If two theories give the same number, I check whether they counted the same thing.
+
+**Find the first difference.** I look for a change in conditions that separates the predictions. I apply the same test to any assumptions I introduce through R²D.
+
+**Return something useful.** I offer a proof, a counterexample, a calculation others can repeat or a measurement that could decide between explanations. I identify what would change my assessment.
+
+The [R²D canon](https://r2dscience.github.io/r2d-canon-publication/) develops the framework. These independent evaluations have their own numbering and editorial record. I welcome corrections and publish dated responses with the author’s permission. Each correction will say what changed and why. Silence implies no agreement.
+
+### Evaluations
+
+[001 · What does a strand crossing count?](evaluations/001-schiller.md) · **Christoph Schiller** · [PDF](print/R2D-Evaluation-001-Schiller.pdf)
+
+Which distinctions survive when a strand geometry describes a physical horizon?
+
+[002 · What must a closure carry forward?](evaluations/002-marr.md) · **R. Wade H. Marr** · [PDF](print/R2D-Evaluation-002-Marr.pdf)
+
+When can a record carry the next operation, and how does the act of connecting two systems change what that record must retain?
+
+[Counting foundations](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md) · [Evaluation template](TEMPLATE.md) · [Reproducible checks](checks/README.md)
+
+<!-- page -->
+
+## One bit of what?
 
 A repair crew gets a call. One of four valves needs attention. Two are on the east water line and two are on the west. The crew has room for one tool kit. The east kit fits both east valves. The west kit fits both west valves.
 
@@ -18,19 +70,19 @@ Only the first tells them which kit to take.
 
 **Information theory measures how much the message narrows the count of possibilities. R²D describes what that count means.**
 
-Recursively Realized Distinguishability (R²D) is a **unitless, dimensionless framework for recursive counting**. It is both **geometry-agnostic and information-agnostic**. We can count the ways to do this job before we draw a map, measure a length or decide how to encode a message. The same count works for a different layout, a different alphabet or a different physical scale.
-
-That is why I use R²D to evaluate independent research. Two investigators can draw very different pictures of nature, or describe it in different symbols, and both recover the same result. I want to know what each has preserved, what each makes visible and where their answers first differ.
-
-<!-- page -->
-
-## How two ones count as One
+### How two ones count as One
 
 Suppose the crew hears “east.” At the scale of choosing a kit, East 1 and East 2 count as the same job. Either valve can replace the other in the request without changing the preparation. At the scale of doing the repair, the distinction matters again.
 
 I use **One** for the multiplicity of compatible ways to realize a common identity. I call the alternatives beneath it the **ones**. The requirement that makes them count together is the *enclosing relation*. Here the fit of the tools to the valves determines which repairs belong together.
 
 At the scale of the whole request there are two possible lines. East is one of those two. Look within East and it is itself a One with two subordinate possibilities. The same is true of West. **What counts as One at one scale counts as one at the next.** This is recursive replacement.
+
+<!-- page -->
+
+## What information measures
+
+The crew needs one answer about the line and one answer about the valve on that line. Each answer distinguishes two equally likely possibilities. Both distinctions have the same size, even though they mean different things.
 
 ### How much is one bit?
 
@@ -44,11 +96,15 @@ One bit distinguishes the two lines. Within either line, one more bit distinguis
 
 Look at East from both scales. **East counts once in the choice of a line. Within East there is a whole bit of choice.** West has the same structure. The number “one bit” tells us how much choice there is. It leaves open what we are choosing between and why the two possibilities count together.
 
-### What does information describe?
+### What makes a distinction useful?
 
 I can replace “East 1” and “East 2” with a single mark, E. Information is the metaphor we use to account for what such replacement preserves or loses. The mark counts as one answer. The line tells us one bit about which kit to take. The valve number tells us zero. The fit of the tools gives those answers their meaning.
 
 Give the crew a universal kit. The same message still gives one bit about the request. The crew now needs **zero bits to choose a kit**. The letters and their frequencies stayed the same. The relationship changed.
+
+### What I look for in a theory
+
+When a theory says that a system stores one bit, I ask what the two alternatives are, what they have in common and when the difference between them matters. The answer tells us what the bit is a bit *of*.
 
 [Addendum 178, §§3–4](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-178-information-and-recursive-replacement.md#information-required-for-continuation) develops the calculation. [Addendum 189, §§1–2](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-189-entropy-as-squared-length.md) follows the change in what counts as one.
 
@@ -56,7 +112,7 @@ Give the crew a universal kit. The same message still gives one bit about the re
 
 ## Where did the crossing go?
 
-Take those same four valves and label them A, B, C and D. Suppose a new job requires two valves to be serviced together. Allow every pair. There are six choices. Draw a line for each pair.
+Take the same four valves and label them A, B, C and D. Suppose a new job requires two valves to be serviced together. Allow every pair. There are six choices. Draw a line for each pair.
 
 ![The six pairs of A, B, C and D drawn on a circle and on a tetrahedron. AC and BD cross only on the left.](assets/six-choices.png)
 
@@ -106,36 +162,4 @@ At four places, $m=2$ and $B_2=6$. The bounds are $28/9$ and $32/9$. As the coun
 
 [Addendum 206](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-206-pi-before-geometry.md) shows how reversible exchanges of the two readings select a disk. The count supplies a coefficient. The permitted changes of reference select a geometry. Repeated planetary returns make an ellipse readable. Retaining two separately replaceable recurrence marks gives a richer [Hopf representation](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-209-recursive-orbital-replacement-and-the-hopf-fibration.md).
 
-<!-- page -->
-
-## What an evaluation should give its author
-
-An investigator can spend years developing a proposal, publish it and still be left wondering whether anyone has worked through the argument. This series is my way of giving that work a careful reading.
-
-I came to this question through muscle. A biophysicist can resolve the cycle of a single molecular motor and still have to explain what sustains the force of a muscle. I want to know what an investigator has succeeded in making visible and what larger relation makes it possible.
-
-The [R²D canon](https://r2dscience.github.io/r2d-canon-publication/) develops the counting framework and its mappings to familiar geometries. This independent series has its own numbering and editorial record. An evaluation carries no canonical authority.
-
-### A common standard
-
-**Reconstruct the result.** Begin with the author’s question, vocabulary and version of the work. Reproduce a specific achievement.
-
-**Translate the description.** Specify what counts once, which changes preserve the reading and which realizations the boundary admits together. If only a coefficient agrees, say so.
-
-**Find the first difference.** Hold the shared result fixed and change one condition. Show where the predictions separate. Apply the same test to assumptions introduced by R²D.
-
-**Return something useful.** Offer a proof, a counterexample, a reproducible calculation or a measurement that would decide between alternatives. Name a result that would change the evaluation.
-
-If I have missed a constraint that changes a count, I would especially value the equation, example or observation that supplies it. With your permission, a dated response can accompany the evaluation. Corrections will identify what changed and why. Silence implies no agreement.
-
-### Evaluations
-
-[001 · What does a strand crossing count?](evaluations/001-schiller.md) · **Christoph Schiller** · [PDF](print/R2D-Evaluation-001-Schiller.pdf)
-
-Which distinctions survive when a strand geometry describes a physical horizon?
-
-[002 · What must a closure carry forward?](evaluations/002-marr.md) · **R. Wade H. Marr** · [PDF](print/R2D-Evaluation-002-Marr.pdf)
-
-When can a record carry the next operation, and how does the act of connecting two systems change what that record must retain?
-
-[Counting foundations](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md) · [Evaluation template](TEMPLATE.md) · [Reproducible checks](checks/README.md)
+This is the distinction I look for in every evaluation. How much of the result follows from what was counted, and how much depends on the physical picture the investigator chose?
