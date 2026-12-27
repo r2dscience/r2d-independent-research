@@ -1,0 +1,31 @@
+# Checks for Evaluation 001
+
+Run `python3 checks/check_001.py` from the project root with Python 3.9 or later and assertions enabled. Only the standard library is used.
+
+The [evaluation](../evaluations/001-schiller.md) refers to the December 25, 2026 manuscript supplied as `tinytheory23.pdf` (41 pages). The author's [project page](https://www.motionmountain.net/quantumgravity.html) provides broader context. The author's manuscript is not redistributed here.
+
+## From binary assignments to marked records
+
+Theorem 001.1 equates two ratios. One can also match the underlying objects after retaining their common multiplicity.
+
+Append a plus sign to each $2m$-place word with $m$ plus signs. Append a minus sign to each $2m$-place word with $m+1$ plus signs. Together these give every length-$(2m+1)$ word with $m+1$ plus signs and $m$ minus signs exactly once.
+
+Group the longer words by cyclic rotation. A repeated block would repeat a number of times dividing both $m$ and $m+1$, so every class has exactly $2m+1$ distinct rotations. Within each class, $m+1$ rotations end in plus and $m$ in minus. This realizes the two native counts with a common class count $C_m$,
+
+$$
+W_m(0)=(m+1)C_m,\qquad W_m(1)=mC_m,\qquad
+C_m=\frac{\binom{2m}{m}}{m+1}.
+$$
+
+For each class, number its minus endings from one to $m$. Give the plus endings the same labels and one star. Fix an ordering once, for instance lexicographic order within each set. Across $m$ independently admitted places the same tuple of rotation classes can accompany both readings. Preserve that tuple while applying the star correspondence of §3. It gives one marked record per central assignment tuple, and one ordinary record per adjacent assignment tuple. Both counts retain the common factor $C_m^m$.
+
+This is a reversible construction. The numbering and interpretation as cuts are specified here. A strand geometry would supply its own physical classification.
+
+## Scope of the tests
+
+- For $m=1,\ldots,6$, enumerate binary rotation classes, increasing cuts and starred words. Verify the inverse correspondence and every finite coefficient, as well as the exact ratio.
+- Enumerate all rank orders through eight ranks. Verify the conditional factor only under equal weights and one prescribed successful order.
+- For two and three labels, enumerate the six-place examples of Proposition 001.2 and check each possible omission. At 720 labels, use the exact completion counts in the proof. Exhaustive enumeration at 720 is unnecessary.
+- Check the four-place count in the series introduction, the recurrence for its bounds on $\pi$, and the numerical factor in the mass example.
+
+These are finite arithmetic checks. The proofs of the general identities are in the text. The checks do not establish a physical horizon measure, a strand transition rate or a particle mass.
