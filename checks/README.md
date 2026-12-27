@@ -8,7 +8,7 @@ The [evaluation](../evaluations/001-schiller.md) refers to the December 25, 2026
 
 Theorem 001.1 equates two ratios. One can also match the underlying objects after retaining their common multiplicity.
 
-Append a plus sign to each $2m$-place word with $m$ plus signs. Append a minus sign to each $2m$-place word with $m+1$ plus signs. Together these give every length-$(2m+1)$ word with $m+1$ plus signs and $m$ minus signs exactly once.
+Append a plus sign to each word of length $2m$ with $m$ plus signs. Append a minus sign to each word of length $2m$ with $m+1$ plus signs. Together these give every word of length $2m+1$ with $m+1$ plus signs and $m$ minus signs exactly once.
 
 Group the longer words by cyclic rotation. A repeated block would repeat a number of times dividing both $m$ and $m+1$, so every class has exactly $2m+1$ distinct rotations. Within each class, $m+1$ rotations end in plus and $m$ in minus. This realizes the two native counts with a common class count $C_m$,
 

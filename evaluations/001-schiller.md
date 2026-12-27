@@ -73,7 +73,7 @@ The common limit is familiar. The useful result is stronger. At every finite $m$
 
 ## 3. A finite correspondence
 
-Take all length-$m$ records on labels $1,\ldots,m$. Repeated labels are allowed. A record admits a cut after $k$ places if the first $k$ labels are strictly increasing. The empty cut and the cut after the first place always qualify. A cut is a possible additional mark on the record.
+Take all records of length $m$ on labels $1,\ldots,m$. Repeated labels are allowed. A record admits a cut after $k$ places if the first $k$ labels are strictly increasing. The empty cut and the cut after the first place always qualify. A cut is a possible additional mark on the record.
 
 **Theorem 001.1.** The mean number of admissible cuts per record equals $R_m$ exactly. The contribution of cut $k$ converges to $1/k!$ for each fixed $k$.
 
@@ -147,7 +147,7 @@ The physical test is whether the local average counts those whole-record extensi
 Schiller gives the mass hierarchy a concrete combinatorial interpretation. A lepton with six tethers must pass through six specified intermediate configurations. Each has $6!=720$ arrangements. Figure 11 and equation (6), pp. 21–22, propose an upper scale
 
 $$
-\frac{m_{\mathrm{P}}}2\,720^{-6}\ \simeq\ 44\ \mathrm{GeV}/c^2,
+\frac{m_{\mathrm{P}}}{2}\cdot 720^{-6}\ \simeq\ 44\ \mathrm{GeV}/c^2,
 \qquad m_{\mathrm{P}}=\sqrt{\hbar c/G}.
 $$
 
