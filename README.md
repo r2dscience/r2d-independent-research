@@ -10,7 +10,7 @@ AI has dramatically increased our capacity to develop alternative mathematical d
 
 This project uses R²D to compare these theories without assuming the geometry or physical interpretation of any one of them. Each evaluation identifies what a theory preserves, what it introduces and what it leaves unresolved. The larger goal is to discover **what every successful description of nature must preserve.**
 
-[Read the evaluations](#evaluations) · [Introduction in PDF](print/R2D-Independent-Research.pdf) · [R²D canon](https://r2dscience.github.io/r2d-canon-publication/)
+[Read the evaluations](#evaluations) · [Editorial independence and AI assistance](#editorial-independence-and-ai-assistance) · [Introduction in PDF](print/R2D-Independent-Research.pdf) · [R²D canon](https://r2dscience.github.io/r2d-canon-publication/)
 
 ### Why R²D?
 
@@ -40,15 +40,23 @@ I came to this work through muscle biophysics. I can study a single molecular mo
 
 **Reconstruct the result.** I start with the author’s question, use the author’s own terms and work through a specific result so the reader can check it.
 
-**Compare the counts.** I ask what counts as one, which alternatives can replace each other and which can occur together. If two theories give the same number, I check whether they counted the same thing.
+**Compare the counts.** What counts as one? Which alternatives can replace each other or occur together? When two theories give the same number, did they count the same thing?
 
 **Test the geometry.** I ask which results survive a change of geometry. I apply the same test to conventional geometries, those proposed by independent researchers and those I use in R²D.
 
 **Find the first difference.** I look for a change in conditions that separates the predictions. I apply the same test to any assumptions I introduce through R²D.
 
-**Return something useful.** I offer a proof, a counterexample, a calculation others can repeat or a measurement that could decide between explanations. I identify what would change my assessment.
+**Return something useful.** I offer a proof, a counterexample, a repeatable calculation or a test the investigator can use. I explain what would change my assessment.
 
-The [R²D canon](https://r2dscience.github.io/r2d-canon-publication/) develops the framework. These independent evaluations have their own numbering and editorial record. I welcome corrections and publish dated responses with the author’s permission. Each correction will say what changed and why. Silence implies no agreement.
+### Editorial independence and AI assistance
+
+These evaluations are independent scholarly commentary on publicly available research. The series has its own numbering and editorial record, separate from the [R²D canon](https://r2dscience.github.io/r2d-canon-publication/). Publication requires no approval from the investigator. Neither publication nor silence implies endorsement.
+
+I invite investigators to point out errors, clarify their proposals and respond. I publish dated responses with the author’s permission. I date each correction and explain what changed and why.
+
+**AI assistance.** I use ChatGPT to help review sources, develop and test mathematical arguments, write code for reproducible checks, and draft and edit the evaluations. I make the editorial decisions and take responsibility for the published analysis and any errors.
+
+These evaluations reflect my own scientific judgment. I speak for myself and do not represent the University of Nevada, Reno or any of its offices or units.
 
 ### Evaluations
 
