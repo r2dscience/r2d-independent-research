@@ -1,0 +1,8 @@
+005.1  5,460 multiplicity lists, all cuts, and horizon ratios passed.
+005.2  273 nonempty catalogs, 1,071 projections, parity and reset checks passed.
+§§5–7  g = 24 versus 21. Five residuals give H = 70 and mean u = 50.4.
+       One additional record gives 28/3 versus 10. Preserving weight five passes 810 extensions.
+       Ten orbital records give mean X = 21, mean of X²/(X + q) = 9, max X = 30.
+005.3–5  1,024 parameter pairs passed the balance, averaging, sharp bound and calibration checks.
+005.6  2,519 rational y values. Peak speed excess 7.46% at b = q/2 (about 1.02e-10 m/s²).
+§9     The first two rings require D² = 2 and 5. All 32 calibrations differ.

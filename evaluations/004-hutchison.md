@@ -10,7 +10,9 @@ I have chosen the instructions so that both orders restore the original state. I
 
 Now compare two positions of the clock with one another.
 
-**In one arrangement of the apparatus you can do no better than guess. In another you can choose the right order five times in eight.** The extra reference comes from the qubits we prepared as blanks.
+Halfway through the transfer, the blank qubits can give you a reference. I toss a fair coin before each run, independently of the program. Heads, I prepare all the blank qubits as zeros. Tails, I prepare them all as ones. I use the same apparatus throughout.
+
+**On one trial with equally likely orders, your best chance is one half if I keep the toss secret. If I tell you how the coin landed, it rises to five in eight.** The preparations are the same in both comparisons. The record tells you which order the clock reading favors.
 
 ## 1. What Hutchison made possible
 
@@ -20,7 +22,7 @@ In [Paper VI, §III.B](https://github.com/lukehutch/gr-qc/blob/65fd6b888f2ae2859
 
 Hutchison’s quaternionic geometry, the conventional complex matrices I use below and the geometries used in R²D have equal standing. **All are projections of the same underlying counting structure.** The quaternion product makes a reversal of order easy to see. The clock makes it possible to ask where that distinction is still readable.
 
-**Scope.** I follow computation, erasure and capture through the December 26, 2026 version of *Octonionic reality*. I specify two clock arrangements and propose an experiment to compare them. The five-in-eight result is an ideal calculation for one trial with equal prior odds. The argument takes place within the associative part of Hutchison’s theory.
+**Scope.** I follow computation, erasure and capture through the December 26, 2026 version of *Octonionic reality*. I specify two clock arrangements and propose an experiment to compare them. The five-in-eight result is an ideal calculation for one trial with equal prior odds. The calculation uses ordinary associative matrices and leaves Hutchison’s exceptional qutrit proposal open.
 
 <!-- page -->
 

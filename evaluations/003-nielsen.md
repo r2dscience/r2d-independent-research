@@ -18,9 +18,9 @@ I first took up Nielsen’s choice of a single turn in [Addendum 195, §5](https
 
 Nielsen starts with a field that includes the reference for comparing phases. R²D starts with the enclosing relation that determines which replacements preserve a reading. **Nielsen’s Hopf geometry and the conventional geometries of quantum states and gauge fields have equal standing in R²D.** All geometries, including those I use here, are projections of the same underlying counting structure. Multiplicity comes first.
 
-I recover Nielsen’s map from the count, identify the requirement that selects one turn and propose a joint measurement. In the example, every measurement on either system alone agrees. A specified outcome on the pair has weight $2/9$ under one rule and $1/9$ under the other.
+Nielsen’s map and the R²D count group the same possibilities together. **That agreement leaves the detector rule open.** I propose two ways to average phase. They agree on every measurement of either system alone. For the product preparation in §10, the same joint outcome has probability $2/9$ under one rule and $1/9$ under the other.
 
-**Scope.** I examine the arguments for the Hopf geometry, projection and readout, with a separate comparison of time order. The sources and versions are listed in §12. The joint test is my proposal. Nielsen’s particle mass calculations lie outside its scope.
+**Scope.** I examine the arguments for the Hopf geometry, projection and readout, with a separate comparison of time order. The sources and versions are listed in §12. Both averaging rules and the joint test are my proposals. Nielsen’s particle mass calculations lie outside its scope.
 
 <!-- page -->
 

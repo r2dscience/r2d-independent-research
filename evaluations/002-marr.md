@@ -8,7 +8,7 @@ Two preparations of an ideal circuit with an inductor and a capacitor (an LC cir
 
 Marr gives the answer in [*A State Is What the Next Operation Needs*](https://zenodo.org/records/23094755). He then drew my attention to a five-place example in R²D. Fill five places with A’s and B’s. Keep both letters present and A in the majority. From four A’s I can change any one of four places. From three A’s I can change only two. I followed each choice one step further, allowing a change to be undone.
 
-**Either start gives eight paths of two changes. At three changes the answers separate again. One start gives thirty-two paths and the other sixteen.**
+**Each start gives eight paths of two changes. Those eight paths reach five distinct endpoints from the first start and seven from the second.** After three changes the first start gives thirty-two paths and the second gives sixteen.
 
 Changing what we ask of a record changes what it must retain. In [*From Closure to Composition*](https://zenodo.org/records/22797747), Marr proves a criterion for carrying an operation through such a record. He also constructs a circuit in which the act of connecting a third resonator changes which distinctions the next operation requires.
 
@@ -16,7 +16,7 @@ Changing what we ask of a record changes what it must retain. In [*From Closure 
 
 **Marr’s geometry is as legitimate as the conventional vector description of electromagnetism.** In R²D, all geometries are projections of the same underlying counting structure. The conventional description displays the electric and magnetic fields separately. Marr brings them together in one expression. Can we recover both fields and all four of Maxwell’s equations in empty space?
 
-My first reading of *From Availability to Projection* ended by asking which substitutions a further operation must refuse. Marr’s deterministic answer coincides with a specific application of R²D’s continuation theorem. The question now is how a physical enclosure selects the distinctions that must survive.
+My first reading of *From Availability to Projection* ended by asking which substitutions a further operation must refuse. Marr’s deterministic criterion is exactly the R²D continuation test when the record must preserve which engagements are allowed, the output and the next record. Which operation does the physical enclosure require?
 
 In [*We’ve Been Counting Backward*](https://r2dscience.github.io/r2d-canon-publication/introduction/), I call it an epiphenomenological (EP) projection error to give the reconstruction of an organizing relation causal priority over that relation. A perfectly predictive record can tempt us into precisely this error. The circuit makes it tangible. Knowing every sampled charge supplies no current to a third resonator.
 
@@ -187,6 +187,8 @@ For equal unit inductances and the in-phase mode $w=(1,1)^T$, a connection to lo
 <!-- page -->
 
 ## 7. Where do the two threes come from?
+
+**The agreement in §2 concerns what a record must preserve once an operation is given.** I now turn to a separate claim in *From Availability to Projection*. Which features of Marr’s electromagnetic geometry follow from the relations he requires?
 
 In FAP, Availability $Q$ is the invariant condition for articulation. An Address is the orientation through which a distinction returns. Observer, instrument and measurement are themselves occurrences within this relation. Marr writes $Q^*=R_k[Q^*]$ for a return through transformation (§4, p. 4). One R²D model separates the realization $x$ from its identity at boundary $B$. A return $U_k$ can change $x$ while preserving its class under $\pi_B$. For a finite set of admitted realizations,
 

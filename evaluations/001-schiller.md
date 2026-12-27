@@ -10,7 +10,7 @@ On page 27, Schiller invites a challenge to the assumptions of his proposed law.
 
 In R²D, all geometries are projections of the same underlying counting structure. **Schiller’s strand geometry and the conventional spinor representation are equally legitimate.** The strands let us see the role of the surroundings in a comparison that a spinor records as a relative sign.
 
-Schiller’s horizon calculation offers a second comparison. He obtains an average of $e$ from successively rarer crossings. I recover the same series by counting how many ways a record can be extended.
+Counting how a record can be extended gives me Schiller’s horizon series one term at a time. His lepton mass estimate shows why the whole matters. **Three sets of histories can agree on the probabilities for any five stages yet give three different chances of completing all six.**
 
 ## 1. What returns after a complete rotation?
 
@@ -202,9 +202,9 @@ A useful further test would keep this algebra fixed and vary the allowed couplin
 
 ### Assessment
 
-Schiller’s rings prompted me to look for the individual terms of the factorial series in the binary count. The correspondence gives us a question to take back to the weave. Of the records that succeed at ring one, what makes exactly one in three succeed at ring two?
+The binary count gives Schiller’s factorial series in the limit. For the six tethers, agreement on every five stages still permits a complete success fraction of $0$, $720^{-6}$ or $720^{-5}$. **The enclosing relation determines which extensions count together.** The six local counts alone cannot establish the proposed bound.
 
-**That is the value of Schiller's geometry. It tells us where to look for a distinction that the count alone leaves open.**
+The rings tell us where to test the relation. Schiller’s recurrence requires one in three successes at ring one to extend to ring two. Equally weighted rank orders would suffice. **With the exterior fixed, what in the weave gives that one-in-three fraction?**
 
 [Finite checks and scope](../checks/README.md) · [Series introduction](../README.md) · [R²D counting foundations](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md)
 

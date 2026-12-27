@@ -36,6 +36,8 @@ An investigator can spend years developing a theory, publish it and still have n
 
 I came to this work through muscle biophysics. I can study a single molecular motor in great detail and still have to explain how a muscle sustains force. That experience shapes the question I bring to each theory. What does the whole require of the parts?
 
+**Each evaluation makes a compatibility argument.** I identify what must remain the same when we replace one description with another. I show where the replacement works and which assumptions make it work. When it fails, I try to give you two possibilities the proposed description treats alike and a comparison that requires different answers. I apply the same test to R²D.
+
 ### How I read a proposal
 
 **Reconstruct the result.** I start with the author’s question, use the author’s own terms and work through a specific result so the reader can check it.
@@ -58,23 +60,29 @@ I invite investigators to point out errors, clarify their proposals and respond.
 
 These evaluations reflect my own scientific judgment. I speak for myself and do not represent the University of Nevada, Reno or any of its offices or units.
 
-### Evaluations
+<!-- page -->
+
+## Evaluations
 
 [001 · What does a strand crossing count?](evaluations/001-schiller.md) · **Christoph Schiller** · [PDF](print/R2D-Evaluation-001-Schiller.pdf)
 
-Which distinctions survive when a strand geometry describes a physical horizon?
+I recover Schiller’s factorial series by counting admissible extensions. I also show why agreement on every five of the six tether stages still leaves the proposed mass bound open.
 
 [002 · What must a closure carry forward?](evaluations/002-marr.md) · **R. Wade H. Marr** · [PDF](print/R2D-Evaluation-002-Marr.pdf)
 
-When can a record carry the next operation, and how does the act of connecting two systems change what that record must retain?
+Marr’s deterministic state criterion is exactly the R²D continuation test for a specified operation. Eight paths from one start reach five endpoints. Eight from another reach seven. Which count is sufficient depends on what the next operation requires.
 
 [003 · Which phase does a detector lose?](evaluations/003-nielsen.md) · **Jenny Lorraine Nielsen** · [PDF](print/R2D-Evaluation-003-Nielsen.pdf)
 
-Can a joint measurement reveal a phase difference hidden in both individual readings?
+Nielsen’s Hopf map preserves relative phase. I propose two ways a detector could average that phase. They agree on every single-system measurement. One joint outcome has probability $2/9$ under one rule and $1/9$ under the other.
 
 [004 · Can a clock remember the calculation?](evaluations/004-hutchison.md) · **Luke Hutchison** · [PDF](print/R2D-Evaluation-004-Hutchison.pdf)
 
-Can a blank qubit reveal which of two programs ran when both give the same answer?
+The same clock rotation can carry different programs. For two programs with the same final answer, keeping a record of how I prepared the blank qubits raises the best chance of identifying the program from one half to five in eight.
+
+[005 · What does a horizon remove?](evaluations/005-mcculloch.md) · **Mike McCulloch** · [PDF](print/R2D-Evaluation-005-McCulloch.pdf)
+
+I recover McCulloch’s horizon fraction by counting compatible realizations. Hiding one place can conceal a full bit of choice or none at all. His galaxy curve gives R²D a test in return. One fixed gravitational calibration cannot reproduce the curve at two different baryonic accelerations.
 
 [Counting foundations](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md) · [Evaluation template](TEMPLATE.md) · [Reproducible checks](checks/README.md)
 
@@ -88,11 +96,9 @@ I can send the crew one bit before they leave. **Which bit should I send?**
 
 I could tell them “east” or “west.” I could just as easily tell them “valve 1” or “valve 2.” Suppose each valve is equally likely to need repair. Either message cuts four possibilities down to two. Each gives the crew exactly one bit about the request.
 
-Only the first tells them which kit to take.
-
 ![One repair can be on the east or west line. Each line has its own valve 1 and valve 2. One bit identifies the line. A second bit identifies the valve on that line.](assets/one-repair.png)
 
-**Information theory measures how much the message narrows the count of possibilities. R²D describes what that count means.**
+The two messages tell us equally much about the request. **Only the line tells us which kit to take.** The fit between the tools and the valves determines which repairs count together before we measure either message in bits.
 
 ### How two ones count as One
 
