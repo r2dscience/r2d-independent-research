@@ -68,6 +68,10 @@ Which distinctions survive when a strand geometry describes a physical horizon?
 
 When can a record carry the next operation, and how does the act of connecting two systems change what that record must retain?
 
+[003 · Which phase does a detector lose?](evaluations/003-nielsen.md) · **Jenny Lorraine Nielsen** · [PDF](print/R2D-Evaluation-003-Nielsen.pdf)
+
+Can a joint measurement reveal a phase difference hidden in both individual readings?
+
 [Counting foundations](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md) · [Evaluation template](TEMPLATE.md) · [Reproducible checks](checks/README.md)
 
 <!-- page -->

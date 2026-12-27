@@ -7,8 +7,9 @@ Run the scripts from the repository root with Python 3.9 or later and assertions
 | [Series introduction](../README.md) | One bit about the valve request, kit choice and the six pairs | `python3 checks/check_introduction.py` |
 | [001 · Schiller](../evaluations/001-schiller.md) | Rotation classes, extensions, joint counts and π bounds | `python3 checks/check_001.py` |
 | [002 · Marr](../evaluations/002-marr.md) | Continuation, five places, circuit modes and nine roles | `python3 checks/check_002.py` |
+| [003 · Nielsen](../evaluations/003-nielsen.md) | Hopf projections, winding counts, joint phase measurements and event order | `python3 checks/check_003.py` |
 
-[Evaluation 002 has its own derivations, sources and scope notes.](002-marr.md)
+[Evaluation 002](002-marr.md) and [Evaluation 003](003-nielsen.md) include separate notes on the derivations and the scope of the checks.
 
 ## Series introduction
 

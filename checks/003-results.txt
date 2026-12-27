@@ -1,0 +1,12 @@
+§§2,6  Clocks K=2..8, occupied roles 1..4: all fibers have K representatives.
+§2     624 marked pairs: reflection and common phase checked on all ordered comparisons.
+§7     Z=(4,2), X=(5,1) for both. Y=(5,1) or (1,5).
+§§4,5  Winding -10..10: finite labels, sampled caps and unwrapping agree.
+§9     3 modes: 19 W, 15 D, 4 W only, 62 neither.
+§9     Entry formulas agree for m=1..8.
+§9     Sector projections: equal traces on 81 matrix units. Four cross terms differ.
+§§8–12 W: (+,-,other) = (2/9,0,7/9). Balanced pair P(+) = 1.
+§§8–12 D: (+,-,other) = (1/9,1/9,7/9). Balanced pair P(+) = 1/2.
+§10    First separation agrees on 120 winding triples. 012 needs 2 systems, 013 needs 3.
+§11    Three flashes: CAB, ACB, ABC, BAC. All three ties and both squared clock factors agree.
+All finite checks passed.
