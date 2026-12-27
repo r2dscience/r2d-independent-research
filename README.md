@@ -16,9 +16,11 @@ This project uses R²D to compare these theories without assuming the geometry o
 
 R²D stands for *Recursively Realized Distinguishability*. It is **geometry-agnostic** because we can count the possibilities before assigning them shapes, distances or directions. It is **information-agnostic** because what counts as different is defined before anyone records that difference as a symbol or a bit.
 
-The counting framework neither requires nor rules out any physical theory in advance. A familiar geometry and a newly proposed one have equal standing.
+**In R²D, no geometry is fundamental. All geometries are projections.** This includes the geometries of conventional physics, from the curved spacetime of general relativity to the geometry of Hilbert space in quantum mechanics.
 
-Two theories can picture nature very differently and still agree on what can change while a result stays the same. A relationship that survives a change of description is called an *invariant*.
+The many ways a whole can be realized constitute its *multiplicity*. A geometry gives us a way to picture the relationships among those possibilities. Multiplicity comes first.
+
+A geometry can describe our observations with extraordinary precision. The *projection error* occurs when we mistake the geometry through which we describe nature for what organizes nature itself.
 
 ### What we can discover together
 
@@ -39,6 +41,8 @@ I came to this work through muscle biophysics. I can study a single molecular mo
 **Reconstruct the result.** I start with the author’s question, use the author’s own terms and work through a specific result so the reader can check it.
 
 **Compare the counts.** I ask what counts as one, which alternatives can replace each other and which can occur together. If two theories give the same number, I check whether they counted the same thing.
+
+**Test the geometry.** I ask which results survive a change of geometry. I apply the same test to conventional geometries, those proposed by independent researchers and those I use in R²D.
 
 **Find the first difference.** I look for a change in conditions that separates the predictions. I apply the same test to any assumptions I introduce through R²D.
 
@@ -126,15 +130,17 @@ I lost the crossing. I kept every choice. I even kept the three ways of dividing
 
 Imagine that two investigators made these drawings independently. The second could write to the first, “I can keep all six of your choices and remove the crossing.”
 
-The circle makes cyclic order visible. A regular tetrahedron makes all six distances equal. If I claim that something happens at the crossing, I owe you a way to distinguish that occurrence.
+**Both drawings are projections.** The circular drawing introduces a crossing. A regular tetrahedron makes all six distances equal. The job requires neither feature. What survives the change of geometry is the same set of six possible pairs. A relationship that survives a change of description is called an *invariant*.
 
 ### Why so many pictures of nature?
 
 The Wolfram Physics Project describes space with an [evolving hypergraph](https://wolframphysics.org/technical-introduction/potential-relation-to-physics/basic-concepts/). Bilson-Thompson, Markopoulou and Smolin represent particle properties with [braided ribbons](https://arxiv.org/abs/hep-th/0603022). Christoph Schiller describes particles, space and black holes with [fluctuating strands](https://www.motionmountain.net/quantumgravity.html).
 
-How can investigators recover the same law and disagree about what nature is made of? Different geometries can preserve the same relationships among possibilities. They can also introduce different features, just as the circle introduced a crossing.
+How can investigators recover the same law and disagree about what nature is made of? Different geometries can preserve the same relationships among possibilities. Each can also introduce features of its own.
 
-**R²D gives no geometry privileged status.** I ask the same question of an unconventional geometry and a familiar one. Which of the distinctions in the drawing does nature require?
+If I claim that something happens at the crossing, I owe you an observation that would distinguish it.
+
+**R²D gives no geometry privileged status.** The counting framework neither requires nor rules out any physical theory in advance. I ask the same question of a familiar geometry and a newly proposed one. Which of the distinctions in the drawing does nature require?
 
 <!-- page -->
 
