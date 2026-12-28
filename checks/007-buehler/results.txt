@@ -1,0 +1,12 @@
+Assignments passing all checks of order 1, 2, 3, 4: [81, 81, 54, 36]
+Excess at order three: 18   Distinct completion sets: 5
+Three-position contexts with 0, 1, 3 allowed completions: [3, 18, 6]
+Trp-cage lower bound on indistinguishable model pairs: 10
+BWV 334. Original triple alone: 16290 pairs
+Minimum pairs sharing a triple from the reported class sizes: 47825 of 1999000 (2.39245%)
+Fixed binary questions to resolve 181 alternatives: 8
+Rule A classes 80 per class 2000 each individual value 100 prefixes per pattern 100 different nonempty completion sets per pattern 1
+Rule B classes 80 per class 2000 each individual value 100 prefixes per pattern 2000 different nonempty completion sets per pattern 20
+Simultaneously attainable lower bounds for A∩L, A∩S, A∩L∩S: [30, 57, 17]
+Crossed comparisons checked: 14641
+All checks passed.

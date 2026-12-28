@@ -1,0 +1,2 @@
+81 assignments, 36 valid, 18 extra trio passes, 27 failing at least one trio.
+972 note selections, 432 legal completion clicks and 4 presets passed.

@@ -1,0 +1,47 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Harmony  R2D.Evaluation007.crossed_comparison._proof_3  [Classical.choice, propext, Quot.sound]
+Harmony  R2D.Evaluation007.overlap._proof_4  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.two_pairs._proof_7  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.instDecidableEqTone._proof_2  []
+Harmony  R2D.Evaluation007.fourth_place  []
+Harmony  R2D.Evaluation007.two_pairs._proof_4  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.crossed_comparison  [Classical.choice, propext, Quot.sound]
+Harmony  R2D.Evaluation007.pair_bound._proof_3  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.complete_counts  []
+Harmony  R2D.Evaluation007.sum_bound._proof_3  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.pair_bound  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.Tone.ofNat_toCtorIdx  []
+Harmony  R2D.Evaluation007.overlap._proof_5  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.reported_bounds._proof_3  [Classical.choice, propext, Quot.sound]
+Harmony  R2D.Evaluation007.overlap  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.two_pairs._proof_6  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.two_pairs  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.two_pairs._proof_8  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.count_breakdown  []
+Harmony  R2D.Evaluation007.overlap._proof_3  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.can_replace  [Quot.sound, propext]
+Harmony  R2D.Evaluation007.incompatible_whole  []
+Harmony  R2D.Evaluation007.sum_bound  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.Tone.Y.sizeOf_spec  []
+Harmony  R2D.Evaluation007.compatible_read  [Quot.sound, propext]
+Harmony  R2D.Evaluation007.two_pairs._proof_3  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.Tone.X.sizeOf_spec  []
+Harmony  R2D.Evaluation007.Tone.Z.sizeOf_spec  []
+Harmony  R2D.Evaluation007.overlap._proof_6  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.instDecidableEqTone._proof_1  []
+Harmony  R2D.Evaluation007.two_pairs._proof_5  [propext, Quot.sound]
+Harmony  R2D.Evaluation007.reported_bounds  [propext, Quot.sound, Classical.choice]
+PASS. 1 module and 32 theorems including generated declarations.
+All theorem dependencies use at most propext, Quot.sound and Classical.choice.
+Assignments passing all checks of order 1, 2, 3, 4: [81, 81, 54, 36]
+Excess at order three: 18   Distinct completion sets: 5
+Three-position contexts with 0, 1, 3 allowed completions: [3, 18, 6]
+Trp-cage lower bound on indistinguishable model pairs: 10
+BWV 334. Original triple alone: 16290 pairs
+Minimum pairs sharing a triple from the reported class sizes: 47825 of 1999000 (2.39245%)
+Fixed binary questions to resolve 181 alternatives: 8
+Rule A classes 80 per class 2000 each individual value 100 prefixes per pattern 100 different nonempty completion sets per pattern 1
+Rule B classes 80 per class 2000 each individual value 100 prefixes per pattern 2000 different nonempty completion sets per pattern 20
+Simultaneously attainable lower bounds for A∩L, A∩S, A∩L∩S: [30, 57, 17]
+Crossed comparisons checked: 14641
+All checks passed.

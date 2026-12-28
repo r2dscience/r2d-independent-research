@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which note fits? · R²D Evaluation 007</title>
+<style>
+:root{--ink:#142F41;--sea:#006B62;--clay:#A7401F;--paper:#F8F7F1;--rule:#CFDCD9;--muted:#45616C;--mint:#E4F3EF;--rust:#FBECE3}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:880px;margin:auto;padding:32px 24px 20px}
+header,footer,.examples,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #98B1AE;padding-bottom:12px;color:var(--muted);font-size:.86rem}
+header b,.cap{font-size:.73rem;font-weight:750;letter-spacing:.11em;text-transform:uppercase;color:var(--sea)}
+h1,h2,p{margin:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.1}
+h1{font-size:clamp(2.3rem,6vw,3.3rem);letter-spacing:-.035em;margin:24px 0 10px}
+h2{font-size:1.6rem;letter-spacing:-.02em}
+.intro{font-size:1.05rem;max-width:72ch}
+.examples{justify-content:start;gap:8px;margin:19px 0 11px;color:var(--muted);font-size:.85rem}
+.examples span{margin-right:5px}
+button{color:inherit;cursor:pointer;background:#fff;border:1px solid #A7BCBB;border-radius:6px;font:inherit;font-weight:650;touch-action:manipulation;transition:background .12s}
+button:hover{background:var(--mint);border-color:var(--sea)}
+button:focus-visible{outline:3px solid #B67524;outline-offset:2px}
+.examples button{padding:7px 13px;letter-spacing:.13em;color:var(--ink)}
+.examples button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+.board{background:white;border-radius:12px;border:1px solid var(--rule);overflow:hidden;box-shadow:0 5px 14px #142F4106}
+.row{display:grid;grid-template-columns:1fr 1.85fr 1.45fr 1.25fr;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid #E4ECEA}
+.head{font-weight:700;color:var(--muted);font-size:.79rem;padding-top:13px;padding-bottom:12px;background:#F1F5F3}
+.voice{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:1.12rem}
+.options{display:flex;gap:6px;max-width:158px}
+.options button{flex:1;min-width:38px;min-height:39px}
+.options button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+.trio,.fits{font-weight:650;font-variant-numeric:tabular-nums}
+.trio{letter-spacing:.23em;color:var(--muted)}
+.fits{color:var(--sea)}
+.fits.none{color:var(--clay)}
+.fits button{color:var(--sea);background:var(--mint);border-color:transparent;min-width:37px;height:36px;margin:0 3px 0 0;font-size:.96rem}
+.fits button:hover{border-color:var(--sea)}
+.fits button[aria-pressed=true]{border-color:var(--sea);box-shadow:inset 0 0 0 1px var(--sea)}
+.mobile{display:none}
+.readout{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule)}
+.answer{padding:16px 20px;background:var(--mint);color:var(--sea)}
+.answer.bad{color:var(--clay);background:var(--rust)}
+.answer b{display:block;font:700 1.55rem/1.3 Georgia,"Times New Roman",serif;margin:4px 0}
+.answer span{font-size:.77rem;font-weight:750;letter-spacing:.07em;text-transform:uppercase}
+.answer p{font-size:.88rem}
+#why{padding:17px 20px;font-size:.98rem;line-height:1.48;border-top:1px solid var(--rule)}
+.total{margin:26px 0 18px}
+.bar{display:flex;gap:3px;margin:14px 0 10px;height:12px;border-radius:4px;overflow:hidden}
+.bar i:nth-child(1){background:var(--sea);flex:36}
+.bar i:nth-child(2){background:var(--clay);flex:18}
+.bar i:nth-child(3){background:#93A7AC;flex:27}
+.legend{display:flex;font-size:.81rem;gap:8px;color:var(--muted)}
+.legend div{flex:1}
+.legend b{display:block;font:700 1.4rem Georgia,serif}
+.legend div:nth-child(1) b{color:var(--sea)}
+.legend div:nth-child(2) b{color:var(--clay)}
+.legend div:nth-child(1){flex:36}
+.legend div:nth-child(2){flex:18}
+.legend div:nth-child(3){flex:27}
+.total p{font-size:.92rem;margin-top:15px}
+footer{padding:13px 0 0;border-top:1px solid #B3C6C3;font-size:.78rem;color:var(--muted)}
+@media(max-width:640px){
+ main{padding:15px 12px}
+ header{font-size:.78rem}
+ h1{margin-top:17px}
+ .intro{font-size:.95rem}
+ .examples{margin:13px 0 9px;gap:5px}
+ .examples button{padding:7px 8px}
+ .head{display:none}
+ .row:not(.head){padding:12px;grid-template-columns:1fr 1fr;gap:9px 8px}
+ .mobile{display:block;color:var(--muted);font:500 .74rem/1.25 system-ui;letter-spacing:0;margin-bottom:4px}
+ .voice{grid-column:1;grid-row:1}
+ .options{grid-column:1;grid-row:2;gap:4px}
+ .trio{grid-column:2;grid-row:1;font-size:.96rem}
+ .fits{grid-column:2;grid-row:2;font-size:.9rem}
+ .fits button{min-width:32px;height:34px;margin-right:2px}
+ .answer{padding:12px 10px}
+ .answer b{font-size:1.25rem}
+ .answer span{font-size:.66rem}
+ .answer p{font-size:.8rem}
+ #why{padding:12px;font-size:.91rem}
+ .legend div:nth-child(n){flex:1}
+ .legend{font-size:.76rem}
+ footer{gap:4px}
+}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header><b>R²D · Evaluation 007</b><span>Josh E. Baker</span></header>
+<h1>Which note fits?</h1>
+<p class="intro">Four voices choose among three abstract notes. The harmony requires <strong>at least one X, one Y and one Z</strong>. Change a note in any row. The last column shows every choice that works for that voice if the other three stay fixed.</p>
+<div class="examples" id="examples" aria-label="Example assignments"><span>Try a set</span></div>
+<section class="board" aria-label="Four voices and their possible completions">
+<div class="row head" aria-hidden="true"><span>Voice</span><span>Current note</span><span>Other three</span><span>Notes that fit</span></div>
+<div id="voices"></div>
+<div role="status" aria-live="polite" aria-atomic="true">
+<div class="readout">
+<div id="local" class="answer"><span>Separate trios</span><b id="count"></b><p id="localText"></p></div>
+<div id="joint" class="answer"><span>Whole harmony</span><b id="result"></b><p id="jointText"></p></div>
+</div>
+<p id="why"></p>
+</div>
+</section>
+<section class="total">
+<h2>All 81 assignments</h2>
+<div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="legend">
+<div><b>36</b>Meet the harmony</div>
+<div><b>18</b>Pass only the trio tests</div>
+<div><b>27</b>Fail a trio test</div>
+</div>
+<p>Each of the 18 extra cases has two copies of one note and two of another. Every trio can be completed, but none of the four voices supplies the missing note. The separate tests admit 54 assignments. Requiring the four actual choices to fit together leaves 36.</p>
+</section>
+<footer><span>Independent R²D illustration · December 28, 2026</span><span>Abstract symbols only · No musical score or audio</span></footer>
+</main>
+<script>
+'use strict';
+const symbols=['X','Y','Z'], names=['Soprano','Alto','Tenor','Bass'];
+const byId=id=>document.getElementById(id);
+function create(tag,cls,text){
+  const n=document.createElement(tag);
+  if(cls)n.className=cls;
+  if(text!==undefined)n.textContent=text;
+  return n;
+}
+function action(label,help,fn){
+  const b=create('button','',label);
+  b.type='button';
+  b.setAttribute('aria-label',help);
+  b.addEventListener('click',fn);
+  return b;
+}
+function analyze(word){
+  const contexts=names.map((_,i)=>word.slice(0,i)+word.slice(i+1));
+  const fits=contexts.map(s=>symbols.filter(note=>new Set(s+note).size===3));
+  const missing=symbols.filter(x=>!word.includes(x));
+  return {contexts,fits,missing,passes:fits.filter(r=>r.length>0).length,valid:missing.length===0};
+}
+let state='XXYY';
+function setNote(i,x){render(state.slice(0,i)+x+state.slice(i+1));}
+const presets=['XXYY','XXYZ','XXXY','XXXX'].map(code=>{
+  const b=action(code,'Try '+code.split('').join(' '),()=>render(code));
+  byId('examples').append(b);
+  return {code,b};
+});
+const rows=names.map((name,i)=>{
+  const row=create('div','row');
+  const voice=create('div','voice');
+  voice.append(create('span','mobile','Current note'),create('span','',name));
+  const options=create('div','options');
+  const trio=create('div','trio');
+  const triple=create('span','');
+  trio.append(create('span','mobile','Other three'),triple);
+  const fit=create('div','fits');
+  const choices=symbols.map(x=>{
+    const b=action(x,'Set '+name+' to '+x,()=>setNote(i,x));
+    options.append(b);
+    return b;
+  });
+  const caption=create('span','mobile','Notes that fit');
+  const none=create('span','','None');
+  fit.append(caption,none);
+  const suggested=symbols.map(x=>{
+    const b=action(x,'Complete the harmony with '+x+' in '+name,()=>setNote(i,x));
+    fit.append(b);
+    return b;
+  });
+  row.append(voice,options,trio,fit);
+  byId('voices').append(row);
+  return {triple,fit,choices,none,suggested};
+});
+function render(word){
+  state=word;
+  const {contexts,fits,missing,passes,valid}=analyze(word);
+  presets.forEach(({b,code})=>b.setAttribute('aria-pressed',String(word===code)));
+  rows.forEach((row,i)=>{
+    row.triple.textContent=contexts[i];
+    row.fit.className='fits'+(fits[i].length?'':' none');
+    row.none.hidden=fits[i].length>0;
+    symbols.forEach((x,j)=>{
+      row.choices[j].setAttribute('aria-pressed',String(word[i]===x));
+      row.suggested[j].hidden=!fits[i].includes(x);
+      row.suggested[j].setAttribute('aria-pressed',String(word[i]===x));
+    });
+  });
+  byId('local').className=passes===4?'answer':'answer bad';
+  byId('joint').className=valid?'answer':'answer bad';
+  byId('count').textContent=passes+' of 4 pass';
+  byId('localText').textContent=passes===4?'Each trio has a possible fourth note.':passes?'One trio has no possible fourth note.':'No trio has a possible fourth note.';
+  byId('result').textContent=word+' · '+(valid?'Fits':'Fails');
+  byId('jointText').textContent=valid?'All three notes occur.':'Missing '+missing.join(' and ')+'.';
+  let msg;
+  if(valid){
+    const flexible=names.filter((_,i)=>fits[i].length===3);
+    msg=flexible.join(' and ')+' can each change freely when the other voices stay fixed. The remaining two voices each supply the only copy of their note.';
+  }else if(passes===4){
+    msg='Each trio needs '+missing[0]+'. In every row the voice left out supplies a different note from the one required. Choose '+missing[0]+' in any one row to make all four choices agree with the rule.';
+  }else if(passes){
+    const i=fits.findIndex(xs=>xs.length===0);
+    msg='Leave out '+names[i]+'. The other three voices all give '+contexts[i][0]+'. One voice cannot supply both missing notes. Change one of the three repeated notes to '+missing[0]+' instead.';
+  }else{
+    msg='Every trio contains only '+word[0]+'. To meet the rule, two different voices must supply '+missing.join(' and ')+'.';
+  }
+  byId('why').textContent=msg;
+}
+render(state);
+</script>
+</body>
+</html>

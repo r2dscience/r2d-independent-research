@@ -88,6 +88,10 @@ I recover McCulloch’s horizon fraction by counting compatible realizations. Hi
 
 Four paired with eight and four paired with sixteen give the same prime-orbit contribution. Four paired with twenty-four gives zero. I show how the permitted intermediate counts predict the difference and check the result against 320 positive zeta zeros.
 
+[007 · The harmony selects the notes](evaluations/007-buehler.md) · **Markus J. Buehler** · [PDF](print/R2D-Evaluation-007-Buehler.pdf)
+
+Every trio can fit a harmony while the quartet fails. I use that distinction to ask which changes preserve a protein fold and whether Buehler’s final melodies fit their original harmony better.
+
 [Counting foundations](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md) · [Evaluation template](TEMPLATE.md) · [Reproducible checks](checks/README.md) · [Canon history](history/README.md)
 
 <!-- page -->

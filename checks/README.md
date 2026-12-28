@@ -1,6 +1,6 @@
 # Reproducible checks
 
-Run the scripts from the repository root with Python 3.9 or later and assertions enabled. The finite checks use only the standard library. The optional Hamiltonian calculation for Evaluation 004 also uses NumPy and SciPy. Regenerating the illustrations for Evaluations 005 and 006 uses NumPy and Matplotlib. The spectral comparison for 006 uses NumPy and the supplied zero ordinates.
+Run the commands from the repository root with assertions enabled. Use Python 3.9 or later for Evaluations 001–006. For 007 use Python 3.10 or later, Lean 4.19.0 and Node.js 18 or later. The finite checks use only the standard library. The optional Hamiltonian calculation for Evaluation 004 also uses NumPy and SciPy. Regenerating the illustrations for Evaluations 005 and 006 uses NumPy and Matplotlib. The spectral comparison for 006 uses NumPy and the supplied zero ordinates.
 
 | Reading | What the script checks | Run |
 | --- | --- | --- |
@@ -13,8 +13,10 @@ Run the scripts from the repository root with Python 3.9 or later and assertions
 | [005 · McCulloch](../evaluations/005-mcculloch.md) | Horizon counts, hidden choices, galaxy rotation, averaging and the two-orbit test | `python3 checks/check_005.py` |
 | [006 · OpenAI](../evaluations/006-openai.md) | Joint counts, prime steps, signed cancellation, marked returns and finite resolution | `python3 checks/check_006.py` |
 | [006 · Spectral comparison](006-openai.md) | Five predicted contributions compared with a sum over 320 positive zeta zeros | `python3 checks/spectral_006.py` |
+| [007 · Buehler](../evaluations/007-buehler.md) | [Lean proofs](007-buehler/Harmony.lean), axiom audit, quartets, pair and overlap bounds, two dictionaries and crossed comparisons | `sh checks/007-buehler/check.sh` |
+| [007 · Four voices](007-buehler.md) | All 81 assignments and the choices displayed by the interactive example | `node checks/007-buehler/test-exhibit.cjs` |
 
-[Evaluation 002](002-marr.md), [Evaluation 003](003-nielsen.md), [Evaluation 004](004-hutchison.md), [Evaluation 005](005-mcculloch.md) and [Evaluation 006](006-openai.md) include separate notes on the derivations and the scope of the checks.
+[Evaluation 002](002-marr.md), [Evaluation 003](003-nielsen.md), [Evaluation 004](004-hutchison.md), [Evaluation 005](005-mcculloch.md), [Evaluation 006](006-openai.md) and [Evaluation 007](007-buehler.md) include separate notes on the derivations and the scope of the checks.
 
 ## Series introduction
 
