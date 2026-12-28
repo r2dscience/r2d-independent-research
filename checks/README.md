@@ -1,6 +1,6 @@
 # Reproducible checks
 
-Run the scripts from the repository root with Python 3.9 or later and assertions enabled. The finite checks use only the standard library. The optional Hamiltonian calculation for Evaluation 004 also uses NumPy and SciPy. Regenerating the illustrations for Evaluation 005 uses NumPy and Matplotlib.
+Run the scripts from the repository root with Python 3.9 or later and assertions enabled. The finite checks use only the standard library. The optional Hamiltonian calculation for Evaluation 004 also uses NumPy and SciPy. Regenerating the illustrations for Evaluations 005 and 006 uses NumPy and Matplotlib. The spectral comparison for 006 uses NumPy and the supplied zero ordinates.
 
 | Reading | What the script checks | Run |
 | --- | --- | --- |
@@ -11,8 +11,10 @@ Run the scripts from the repository root with Python 3.9 or later and assertions
 | [004 · Hutchison](../evaluations/004-hutchison.md) | Clock readings, instruction order, finite baths and orbital recoil | `python3 checks/check_004.py` |
 | [004 · Direct clock simulation](004-hutchison.md) | Full Hamiltonian evolution and the proposed five-in-eight test | `python3 checks/clock_hamiltonian.py` |
 | [005 · McCulloch](../evaluations/005-mcculloch.md) | Horizon counts, hidden choices, galaxy rotation, averaging and the two-orbit test | `python3 checks/check_005.py` |
+| [006 · OpenAI](../evaluations/006-openai.md) | Joint counts, prime steps, signed cancellation, marked returns and finite resolution | `python3 checks/check_006.py` |
+| [006 · Spectral comparison](006-openai.md) | Five predicted contributions compared with a sum over 320 positive zeta zeros | `python3 checks/spectral_006.py` |
 
-[Evaluation 002](002-marr.md), [Evaluation 003](003-nielsen.md), [Evaluation 004](004-hutchison.md) and [Evaluation 005](005-mcculloch.md) include separate notes on the derivations and the scope of the checks.
+[Evaluation 002](002-marr.md), [Evaluation 003](003-nielsen.md), [Evaluation 004](004-hutchison.md), [Evaluation 005](005-mcculloch.md) and [Evaluation 006](006-openai.md) include separate notes on the derivations and the scope of the checks.
 
 ## Series introduction
 

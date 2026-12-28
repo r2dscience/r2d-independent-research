@@ -1,0 +1,11 @@
+ 4,  6  joint 12  shared 2  keep 1/2  contact 0
+ 4,  8  joint  8  shared 4  keep 1/4  contact 4 ln 2
+ 4, 12  joint 12  shared 4  keep 1/4  contact 4 ln 3
+ 4, 16  joint 16  shared 4  keep 1/4  contact 4 ln 2
+ 4, 24  joint 24  shared 4  keep 1/4  contact 0
+1128 pairs through 48, 150 comparable, 103 chains.
+Signed cancellation agrees with the joint increment for 2 through 48.
+Directed weights, four-label cap and marked returns passed.
+Layer counts, binary truncation and the two doubling images passed.
+442 weighted depth comparisons and finite image sizes passed.
+All finite checks passed.

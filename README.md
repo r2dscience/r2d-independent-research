@@ -2,7 +2,7 @@
 
 *A common basis for comparing physical theories*
 
-**Josh E. Baker** · Series introduction · Revised December 27, 2026
+**Josh E. Baker** · Series introduction · Revised December 28, 2026
 
 R²D is a framework for counting possibilities. It starts with a whole and counts the different ways that whole can be realized. The whole can itself count as one possibility within a larger whole. This **recursive counting** is unitless and dimensionless. It requires no particular geometry and no particular way of recording information.
 
@@ -84,7 +84,11 @@ The same clock rotation can carry different programs. For two programs with the 
 
 I recover McCulloch’s horizon fraction by counting compatible realizations. Hiding one place can conceal a full bit of choice or none at all. His galaxy curve gives R²D a test in return. One fixed gravitational calibration cannot reproduce the curve at two different baryonic accelerations.
 
-[Counting foundations](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md) · [Evaluation template](TEMPLATE.md) · [Reproducible checks](checks/README.md)
+[006 · What does a prime orbit count?](evaluations/006-openai.md) · **OpenAI** · [PDF](print/R2D-Evaluation-006-OpenAI.pdf)
+
+Four paired with eight and four paired with sixteen give the same prime-orbit contribution. Four paired with twenty-four gives zero. I show how the permitted intermediate counts predict the difference and check the result against 320 positive zeta zeros.
+
+[Counting foundations](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md) · [Evaluation template](TEMPLATE.md) · [Reproducible checks](checks/README.md) · [Canon history](history/README.md)
 
 <!-- page -->
 
