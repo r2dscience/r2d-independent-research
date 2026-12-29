@@ -49,13 +49,13 @@ For example, two adjacent B’s give $-I$. The two A’s surrounding them contri
 
 ### Where did the sign go?
 
-A spinor and its negative give the same spin direction. The Hopf reading $q\,n\,\bar q$ is unchanged when $q$ is replaced by $-q$. A coherent reference arm that bypasses the operations can recover the sign by interference. Its relative phase must be fixed. A measurement of the final spin alone permits all six orders to replace one another.
+A spinor and its negative give the same spin direction. The Hopf reading $`q\,n\,\bar q`$ is unchanged when $q$ is replaced by $-q$. A coherent reference arm that bypasses the operations can recover the sign by interference. Its relative phase must be fixed. A measurement of the final spin alone permits all six orders to replace one another.
 
 Let $X_m$ contain the $\binom{2m}{m}$ words with equal numbers of the two letters. Count each word once. Let $\pi$ specify the complete report an apparatus is allowed to keep. The R²D multiplicity of report $y$ is
 
-$$
+```math
 W_y=|\{w\in X_m:\pi(w)=y\}|.
-$$
+```
 
 At $m=2$ the spin report has one class of size six. The referenced sign gives classes of sizes four and two. [Addendum 195, §4](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-195-what-does-the-hopf-fibration-count.md) identifies the common phase removed by the Hopf reading. [Addendum 209, §§14–15](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-209-recursive-orbital-replacement-and-the-hopf-fibration.md) asks what becomes readable once there is another occurrence to compare with it.
 
@@ -75,15 +75,15 @@ In the clock sector with one excitation, use clock first in the tensor product. 
 
 ### Where Hutchison puts the program
 
-Change coordinates by $D=\sum_k |k\rangle\langle k|\otimes U_k$. Each forward step of $D^\dagger H D$ contains $U_k^\dagger V_k U_{k-1}=I$. The remaining matrix generates a spin-$K/2$ rotation. The constant fixes the phase at arrival.
+Change coordinates by $D=\sum_k |k\rangle\langle k|\otimes U_k$. Each forward step of $D^\dagger H D$ contains $U_k^\dagger V_k U_{k-1}=I$. The remaining matrix generates a rotation for spin $K/2$. The constant fixes the phase at arrival.
 
 For a clock starting at zero and data initially in $|\psi\rangle$, the state at time $t$ is
 
-$$
+```math
 \sum_{k=0}^{K} a_k |k\rangle\otimes U_k|\psi\rangle,\qquad
 a_k=e^{iK\omega t/2}(-i)^k\sqrt{\binom Kk}
 \,x^{k/2}(1-x)^{(K-k)/2},
-$$
+```
 
 where $x=\sin^2(\omega t/2)$ and $0\le t\le t_*=\pi/\omega$. One way to see the coefficients is to rotate $K$ identical two-state factors. Exactly $\binom Kk$ strings have $k$ factors in the second state. Their normalized symmetric sum gives site $k$.
 
@@ -101,10 +101,10 @@ Hutchison identifies computation with the associative flow of physical time. I d
 
 A clock can be read in a basis that compares two sites coherently. Trace out the data, initially in state $\rho$. The clock density matrix $R$ has entries
 
-$$
+```math
 R_{\ell j}=a_\ell\overline{a_j}\,
 \operatorname{tr}(\rho\,U_j^\dagger U_\ell).
-$$
+```
 
 This is the weighted form of the operator overlap measurement in [Boette and Rossignoli, §III.4, (76)–(79)](https://arxiv.org/html/1806.00956v2). I assume a fixed site phase convention and access to both real and imaginary parts. All $a_j$ are nonzero at an interior time. Repetitions at that time can therefore recover the whole overlap table.
 
@@ -274,7 +274,7 @@ $$
 
 Omit the last term for $h=0$. The overall mean is $\sum_y m_y P_{m_y}/|X|$.
 
-**Proof.** Conditional on the class, the eigenvalues are $s$ copies of each $\lambda_j/s$. A rank-$d$ success projector collects at most the largest $d$ weights. This is the single-target optimization of [Mohammady, Mohseni and Omar, §2.2](https://arxiv.org/abs/1510.02062). Assign those directions to the $d$ target slots for each label. The assignments have disjoint domains and ranges across labels. Complete the permutation arbitrarily. First applying a Fourier transform across the $s$ words of each class gives each input equal weight on those words at each bath level. The permutation and the final basis test therefore give every input the class mean. $\square$
+**Proof.** Conditional on the class, the eigenvalues are $s$ copies of each $\lambda_j/s$. A success projector of rank $d$ collects at most the largest $d$ weights. This is the single-target optimization of [Mohammady, Mohseni and Omar, §2.2](https://arxiv.org/abs/1510.02062). Assign those directions to the $d$ target slots for each label. The assignments have disjoint domains and ranges across labels. Complete the permutation arbitrarily. First applying a Fourier transform across the $s$ words of each class gives each input equal weight on those words at each bath level. The permutation and the final basis test therefore give every input the class mean. $\square$
 
 <!-- page -->
 
@@ -284,10 +284,10 @@ Take a register with $N$ equally likely labels of equal energy. Let its bath hav
 
 **Theorem 004.8.** Under the operations of §9, allow mean bath energy gain at most $B\ge0$. The greatest average probability of giving the required report is
 
-$$
+```math
 P_{\max}(B)=\frac{k}{N}
 +\min\left\{\frac B\Delta,\ \frac{b(2p-1)}{N}\right\}.
-$$
+```
 
 **Proof.** Each final joint basis population is a weighted average of initial populations. A ground slot initially has the maximum $p/N$ and can only lose. An excited slot starts at the minimum $(1-p)/N$ and can only gain. The total gain of excited slots is the mean bath energy increase divided by $\Delta$.
 

@@ -35,7 +35,7 @@ The article uses the galaxy prescription stated in 2017 and invoked again in the
 1. Enumerate every positive multiplicity list of length one through six with entries one through four. Verify the finite difference identity at every cut and count the losses in the two four-by-four examples.
 2. Enumerate every nonempty binary catalog through length three, and every prefix. Count all completions and compare with full admission of the hidden suffixes. Check the switch and reset examples at three and eight places.
 3. Work in exact fractions for the 9, 40 example, including the weighted extension. Test 1,024 positive pairs $(b,g-b)$, inferring the two required values of $q$. Check the constant and variable residual constructions, the sharp and strict fluctuation examples, and source, inertia and area ratios.
-4. Test the speed extremum identity at 2,519 rational values of $g_1/b$. Verify the rounding of the peak using fourth powers and $c=299\,792\,458\ \mathrm{m\,s^{-1}}$. Check the calibration sequence for 32 radii.
+4. Test the speed extremum identity at 2,519 rational values of $g_1/b$. Verify the rounding of the peak using fourth powers and $`c=299\,792\,458\ \mathrm{m\,s^{-1}}`$. Check the calibration sequence for 32 radii.
 
 The integer and rational examples check the formulas independently of the general proofs. They do not identify a physical register at a horizon or establish the motion of a star.
 

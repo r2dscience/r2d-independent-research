@@ -58,11 +58,11 @@ The script checks quarter-period and half-period maps for the unit LC circuit ex
 
 For the generalized interaction on page 6, take the equilibrium as zero. Use the positive inductance matrix $L$ and a fixed coupling. If $\ell=cLw$ and $x=wa$, then
 
-$$
+```math
 \ddot a+\Omega^2a=-g_pc(cw^TLw\,a-z).
-$$
+```
 
-The reciprocal parent force is $g_p(cw^TLw\,a-z)$. This is closure of a mode in a **joint** continuation. The child variables alone would still require the parent input. A switched connection also requires the accounting of switching work described in *Composition* equation 20. The program checks acceleration tangency exactly with $w=(1,1)^T$, three diagonal choices of $L$, 48 nonzero connection vectors and 25 pairs of initial positions for each. The analytic criterion permits arbitrary normal modes and arbitrary parent initial data within this ideal interaction family.
+The reciprocal parent force is $`g_p(cw^TLw\,a-z)`$. This is closure of a mode in a **joint** continuation. The child variables alone would still require the parent input. A switched connection also requires the accounting of switching work described in *Composition* equation 20. The program checks acceleration tangency exactly with $w=(1,1)^T$, three diagonal choices of $L$, 48 nonzero connection vectors and 25 pairs of initial positions for each. The analytic criterion permits arbitrary normal modes and arbitrary parent initial data within this ideal interaction family.
 
 ### Nine offices and delayed recovery
 
@@ -118,10 +118,10 @@ The program verifies the ranks by exact rational elimination with $u=e_1+e_2+e_3
 
 In the orientation of §10, the scalar and trivector equations in the enlarged family have the coefficient matrix
 
-$$
+```math
 \begin{pmatrix}a&-b\\ b&a\end{pmatrix}
 \begin{pmatrix}\nabla\cdot E\\ \nabla\cdot B\end{pmatrix}=0.
-$$
+```
 
 Its determinant is positive for $a\ne0$. The script checks all eighteen single-component spatial derivatives of $E,B$ separately on the two weight basis elements and on one mixture. Linearity in the derivatives and in the weight makes these coefficient checks exact. For the periodic modes it differentiates sine and cosine coefficients, checks both curl signs and verifies the quadratic expressions for radial and angular rates on three coefficient pairs.
 

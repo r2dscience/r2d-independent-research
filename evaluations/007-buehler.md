@@ -58,16 +58,16 @@ It is easy to imagine a chain making contact with itself as the melody proceeds.
 
 In [Addendum 010](https://github.com/r2dscience/r2d-canon-publication/blob/43ad9eab991a8394aef3bbb3053b0f00458ab354/addenda/addendum-010-folded-statehood-occurs-before-the-folding-trajectory.md#L434-L518), I distinguish a folded state from any particular configuration or route into it. Sequence and surroundings constrain the possibilities. For specified conditions $E$, sequence $s$ and a stated criterion for membership in fold $F$, write
 
-$$
+```math
 \Omega_{F,s,E}=\{x:\ x\text{ is admissible under }s,E
                      \text{ and realizes }F\}.
-$$
+```
 
 For a local arrangement $a$, let $C(a)$ contain all arrangements of the rest that complete it.
 
-$$
+```math
 C(a)=\{b:(a,b)\in\Omega_{F,s,E}\}.
-$$
+```
 
 Two alternatives are freely interchangeable exactly when $C(a)=C(a')$. A measurement can settle every such compatibility question precisely when alternatives it reads as identical admit the same partners. If even one partner works for only one of them, it exposes the missing distinction.
 

@@ -82,9 +82,9 @@ $$
 
 For $t=\ln a+x$ and $t+u=\ln b+y$, put $u=\ln(b/a)+y-x$. The real integral becomes
 
-$$
+```math
 a\iint\frac{e^x w(x)w(y)}{1-e^{-2(\ln(b/a)+y-x)}}\,dx\,dy.
-$$
+```
 
 The program uses Gauss–Legendre quadrature on both support intervals. The cosine sum in §5 uses the critical-line specialization of Paper I and pairs conjugate zeros. The program computes the spectral values before comparing with the predicted targets. Rounding can give a small negative residual at zero. The largest discrepancy with 320 positive ordinates was $2.42\times10^{-10}$ in this run. The difference between quadrature orders 192 and 256 was at most $5.60\times10^{-14}$ at the precision shown. Floating-point results may vary. Changing quadrature order checks discretization. It cannot bound the omitted tail or independently establish the Riemann hypothesis.
 
@@ -94,23 +94,23 @@ Fix one place $w$ above $p$ before averaging over places. Let $P=\ln p$, let $I$
 
 At time zero only nonidentity marks $h$ are tested. Write $I^r$ for upper ramification groups and $I_k$ for lower ramification groups. Then
 
-$$
+```math
 \gamma_w(\{(0,h)\})
 = P\int_{-1}^\infty\frac{\mathbf1_{\{h\in I^r\}}}{|I^r|}\,dr
 =\frac{P}{e}\sum_{k\ge0}\mathbf1_{\{h\in I_k\}}.
-$$
+```
 
 The interval from $-1$ to zero contributes $1/e$ for $h\in I$. Each later lower index contributes an upper interval of width $|I_k|/e$ with uniform mass $1/|I_k|$ when the mark survives. For $h\ne1$ only finitely many terms remain. This is [Paper I’s inertia example](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex#L19764-L19784). From [its contact formula](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex#L2508-L2555), at a common time $t$ and for two distinct marks on this orbit,
 
-$$
+```math
 M((t,g),(t,gh))=\frac{e^tP}{e}\sum_{k\ge0}\mathbf1_{\{h\in I_k\}} .
-$$
+```
 
 **What can be recovered?** Given the full single-place table with the group labels and multiplication retained, the first positive support $S=I\phi$ gives $I=SS^{-1}$. Because the lower groups are nested, the equal-time masses recover each one by
 
-$$
+```math
 I_k=\{1\}\cup\left\{h\ne1:\frac{e}{P}\gamma_w(\{(0,h)\})\ge k+1\right\}.
-$$
+```
 
 Conversely, the coset and filtration give all these masses. The coset specifies a Frobenius class modulo inertia. This calculation singles out no preferred lift. Forgetting the labels at the rational level sends the equal-time contribution to the excluded identity. The inversion applies to an individual marked place, with its weights known, before the average over places.
 

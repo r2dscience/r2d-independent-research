@@ -34,9 +34,9 @@ With $s$ occupied roles, all joint assignments allowed and every pairwise delay 
 
 Join successive marks into circles and allow every share $0\le t\le1$. These are the representation choices in §195.4. Write the phases in radians. A role of zero share has no mark.
 
-$$
+```math
 z_0=\sqrt{1-t}\,e^{ia},\qquad z_1=\sqrt{t}\,e^{ib}.
-$$
+```
 
 Varying the shares and dropping the absent mark at each endpoint gives the unit sphere in $\mathbb C^2$. With the external reference covered, (195.7) gives
 
@@ -68,9 +68,9 @@ Nielsen identifies a real ambiguity in reconstructing a potential from a magneti
 
 Take the product bundle $\mathbb R^3\times U(1)$. The constant phase $1$ gives a global section. In real potential units, with $r^2=x^2+y^2+z^2$, take
 
-$$
+```math
 A=xe^{-r^2}\,dy,\qquad A'=A+d\chi
-$$
+```
 
 for any smooth compactly supported $\chi$. The curvature at the origin is $dx\wedge dy$, so the field is nonzero. Yet $dA'=dA$ for every choice. Both potentials are global and decay at infinity. Changing the section changes the representative.
 
@@ -80,10 +80,10 @@ The field leaves an entire class of potentials available on a trivial bundle. A 
 
 On every closed sphere the example above has $\int_{S^2}dA=0$ by Stokes’ theorem. For the curvature Nielsen writes on p. 10, with her orientation and imaginary units,
 
-$$
+```math
 F=\frac{i}{2}\sin\theta\,d\theta\wedge d\phi,\qquad
 \frac{1}{2\pi i}\int_{S^2}F=1 .
-$$
+```
 
 This calculation rules out a single global potential on that sphere. The integral measures one turn between local references. I would put it at the center of the argument.
 
@@ -105,7 +105,7 @@ Here the actual change of label is required to retain differences. The topologic
 2. Pulling the bundle back by maps from the sphere to itself can realize every integer Chern number.
 3. $|k|=1$.
 
-**Proof.** A clock with $K$ marks gives $K/\gcd(K,k)$ different answers. For $k=0$ they coincide. For $|k|>1$ the $|k|$-mark clock loses them all. Either unit sign permutes every clock. This is [Theorem 195.3](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-195-what-does-the-hopf-fibration-count.md). On the sphere, a map of degree $j$ multiplies the integrated Chern number by $j$. Maps of every integer degree exist, for example by suspending degree-$j$ circle maps. The obtainable numbers form $k\mathbb Z$, which contains one exactly for the two unit signs. $\square$
+**Proof.** A clock with $K$ marks gives $K/\gcd(K,k)$ different answers. For $k=0$ they coincide. For $|k|>1$ the $|k|$-mark clock loses them all. Either unit sign permutes every clock. This is [Theorem 195.3](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-195-what-does-the-hopf-fibration-count.md). On the sphere, a map of degree $j$ multiplies the integrated Chern number by $j$. Maps of every integer degree exist, for example by suspending circle maps of degree $j$. The obtainable numbers form $k\mathbb Z$, which contains one exactly for the two unit signs. $\square$
 
 ### What the universal construction adds
 
@@ -123,7 +123,7 @@ $$
 f_k(x)=x+(k-1)x(2x-1),\qquad k\in\mathbb Z.
 $$
 
-Use $A_N=i f_k\,d\phi$ and $A_S=i(f_k-k)\,d\phi$ on the northern and southern charts. The respective coefficients vanish quadratically in polar distance at their own poles. The forms are regular there. They differ by $ik\,d\phi$ and have common curvature $i f'_k(x)\,dx\wedge d\phi$. The normalized integral over the sphere is $f_k(1)-f_k(0)=k$.
+Use $`A_N=i f_k\,d\phi`$ and $`A_S=i(f_k-k)\,d\phi`$ on the northern and southern charts. The respective coefficients vanish quadratically in polar distance at their own poles. The forms are regular there. They differ by $`ik\,d\phi`$ and have common curvature $`i f'_k(x)\,dx\wedge d\phi`$. The normalized integral over the sphere is $f_k(1)-f_k(0)=k$.
 
 ![Three cap integrals agree at the equator and end at zero, one and two turns.](assets/nielsen-caps.png)
 
@@ -209,9 +209,9 @@ Assume that three modes with labels $j=0,1,2$ can be prepared and read as distin
 
 W and D are two candidate averaging rules I introduce. Each retains all channel populations. Each also removes every off-diagonal entry of a single-system density matrix. For W the multiplier of entry $j,k$ averages to
 
-$$
+```math
 \frac1{2\pi}\int_0^{2\pi}e^{i(j-k)\theta}\,d\theta=\delta_{jk}.
-$$
+```
 
 For D the two independent factors average to zero when $j\ne k$. Thus **every measurement on one system alone agrees**, provided the random setting remains unavailable.
 
@@ -269,7 +269,7 @@ $$
 r_*=\frac{c-a}{\gcd(b-a,c-b)} .
 $$
 
-**Proof.** Let $p=(b-a)/g$, $q=(c-b)/g$, where $g$ is the denominator above. Compare two length-$r$ strings. Their difference in label counts $d$ satisfies $\sum d_j=0$. Equal total winding further requires $a d_a+b d_b+c d_c=0$. Since $p,q$ are coprime, the solutions are integer multiples of $(q,-p-q,p)$. D keeps just the zero difference.
+**Proof.** Let $p=(b-a)/g$, $q=(c-b)/g$, where $g$ is the denominator above. Compare two strings of length $r$. Their difference in label counts $d$ satisfies $\sum d_j=0$. Equal total winding further requires $a d_a+b d_b+c d_c=0$. Since $p,q$ are coprime, the solutions are integer multiples of $(q,-p-q,p)$. D keeps just the zero difference.
 
 Any nonzero multiple requires at least $p+q$ places on each side. At equality compare $q$ copies of $a$ followed by $p$ of $c$ with $p+q$ copies of $b$. The equal-amplitude preparation and the plus and minus test above work with these strings. Thus no smaller joint state can separate the averages, and this one does. $\square$
 

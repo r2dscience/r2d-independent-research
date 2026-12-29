@@ -69,14 +69,14 @@ One possible place among $N$ and one binary choice at each of $N$ places are dif
 
 Let $\Omega$ be the set of complete binary records of length $N$ admitted by the enclosure. Retain the first $K$ marks. For any visible record $y$ let $W_K(y)$ count its compatible completions. This is the [R²D multiplicity](https://github.com/r2dscience/r2d-canon-publication/blob/main/canon/part-i.md) of one readable result.
 
-$$
+```math
 W_K(y)=|\{x\in\Omega:\pi_K(x)=y\}|\le 2^{N-K}.
-$$
+```
 
 **Proposition 005.2.** Every visible record leaves exactly $N-K$ independent binary choices available precisely when every admitted visible record can be joined to every binary suffix.
 
 **Proof.** There are just $2^{N-K}$ possible suffixes. Each can complete a given prefix at most once. Equality for each prefix therefore means
-$\Omega=\pi_K(\Omega)\times\{0,1\}^{N-K}$. The converse follows by counting. $\square$
+$`\Omega=\pi_K(\Omega)\times\{0,1\}^{N-K}`$. The converse follows by counting. $\square$
 
 ![Every visible pair has two completions on the unrestricted panel. The even panel keeps exactly one of those completions per pair.](assets/mcculloch-panel.png)
 
@@ -236,10 +236,10 @@ On the other hand $X/(X+q)\ge X/(M+q)$. Averaging gives $b/(g+b)\ge g/(M+q)$. Us
 
 Take seven realizations with $X=30$ and three with $X=0$. At $q=40$,
 
-$$
+```math
 \langle X\rangle=\frac7{10}\,30=21,\qquad
 \left\langle\frac{X^2}{X+q}\right\rangle=\frac7{10}\frac{900}{70}=9.
-$$
+```
 
 The zero refers to the orbital part alone. The full horizon acceleration there is $q$. This example admits the zero-response endpoint. It is a count of possible records, with no assertion that a star follows this history.
 
@@ -270,9 +270,9 @@ $$
 =\frac34+\left(\frac1y-\frac12\right)^2 .
 $$
 
-The minimum occurs at $y=2$. There $g_1=q$ and $g_2=\sqrt3\,q/2$. Since $v^2=rg$, the larger predicted speed exceeds the smaller by **7.46%**. $\square$
+The minimum occurs at $y=2$. There $g_1=q$ and $`g_2=\sqrt3\,q/2`$. Since $v^2=rg$, the larger predicted speed exceeds the smaller by **7.46%**. $\square$
 
-McCulloch uses $\Theta=8.8\times10^{26}\ \mathrm m$ for the present cosmic diameter in his 2017 paper. The largest fractional speed difference then occurs at $b\simeq1.02\times10^{-10}\ \mathrm{m\,s^{-2}}$. A useful galaxy must also place this acceleration within the region where the proposed residual prescription applies.
+McCulloch uses $\Theta=8.8\times10^{26}\ \mathrm m$ for the present cosmic diameter in his 2017 paper. The largest fractional speed difference then occurs at $`b\simeq1.02\times10^{-10}\ \mathrm{m\,s^{-2}}`$. A useful galaxy must also place this acceleration within the region where the proposed residual prescription applies.
 
 <!-- page -->
 

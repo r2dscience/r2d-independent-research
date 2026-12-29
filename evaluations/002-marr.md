@@ -44,9 +44,9 @@ The first condition preserves permission to proceed. The second preserves the an
 
 In Recursively Realized Distinguishability (R²D), [Addendum 186, §2](https://github.com/r2dscience/r2d-canon-publication/blob/main/addenda/addendum-186-enclosing-compatibility-before-compositional-design.md) asks which realizations can replace one another under a given enclosing comparison. I choose the following continuation profile for this comparison.
 
-$$
+```math
 P_r(s)=\{(\eta,o_\eta(s),r(U_\eta s))\mid\eta\in E(s)\}.
-$$
+```
 
 **Correspondence.** Substituting this profile into (186.6) gives exactly Marr’s test.
 
@@ -67,7 +67,7 @@ r(q,I)=(q,W),\qquad W=\frac{q^2}{2C}+\frac{LI^2}{2},
 \qquad \omega_0=\frac1{\sqrt{LC}}.
 $$
 
-Where $W>q^2/(2C)$, precisely two states have this record. Their currents are $\pm I_*$, with $I_*=\sqrt{(2W-q^2/C)/L}$. The same circuit equation $\ddot q=-\omega_0^2 q$ gives the two possible charges after time $\tau$.
+Where $W>q^2/(2C)$, precisely two states have this record. Their currents are $`\pm I_*`$, with $`I_*=\sqrt{(2W-q^2/C)/L}`$. The same circuit equation $\ddot q=-\omega_0^2 q$ gives the two possible charges after time $\tau$.
 
 $$
 q_\pm(\tau)=q\cos\psi\ \pm\frac{I_*}{\omega_0}\sin\psi,
@@ -107,10 +107,10 @@ Count complete paths of successive one-place changes. Keep the order, allow an i
 
 **Two-step result.** For the two starting profiles in the order above, let $N_j$ be the column of numbers of paths of length $j$. The matrix entries count ways from each row profile into each column profile.
 
-$$
+```math
 M=\begin{pmatrix}0&4\\2&0\end{pmatrix},\qquad
 M^2=8\,\mathrm{Id},\qquad N_j=M^j\binom{1}{1}.
-$$
+```
 
 Consequently for every $m\ge0$,
 
@@ -176,9 +176,9 @@ I vary Marr’s coupling in equation 17. Let $z$ be the parent coordinate and ta
 
 **Proof.** On the plane the child acceleration is
 
-$$
+```math
 \ddot x=-\Omega^2 wa-g_p L^{-1}\ell\,(\ell^Twa-z).
-$$
+```
 
 As $z$ varies, the second term stays along $w$ exactly when $L^{-1}\ell$ does. This condition also suffices for all subsequent motion by uniqueness of the linear evolution. $\square$
 
@@ -190,7 +190,7 @@ For equal unit inductances and the in-phase mode $w=(1,1)^T$, a connection to lo
 
 **The agreement in §2 concerns what a record must preserve once an operation is given.** I now turn to a separate claim in *From Availability to Projection*. Which features of Marr’s electromagnetic geometry follow from the relations he requires?
 
-In FAP, Availability $Q$ is the invariant condition for articulation. An Address is the orientation through which a distinction returns. Observer, instrument and measurement are themselves occurrences within this relation. Marr writes $Q^*=R_k[Q^*]$ for a return through transformation (§4, p. 4). One R²D model separates the realization $x$ from its identity at boundary $B$. A return $U_k$ can change $x$ while preserving its class under $\pi_B$. For a finite set of admitted realizations,
+In FAP, Availability $Q$ is the invariant condition for articulation. An Address is the orientation through which a distinction returns. Observer, instrument and measurement are themselves occurrences within this relation. Marr writes $`Q^*=R_k[Q^*]`$ for a return through transformation (§4, p. 4). One R²D model separates the realization $x$ from its identity at boundary $B$. A return $U_k$ can change $x$ while preserving its class under $\pi_B$. For a finite set of admitted realizations,
 
 $$
 \pi_B(U_k x)=\pi_B(x),\qquad W_{B,i}=|\pi_B^{-1}(i)|.
@@ -355,9 +355,9 @@ $$
 
 The phase of $(x_s,y_s)$ turns at $-saq$. Differentiating $A_s^2=x_s^2+y_s^2$ gives $2sbq A_s^2$. At the common phase return $\tau=2\pi/(|a|q)$,
 
-$$
+```math
 \frac{A_+(\tau)}{A_-(\tau)}=\frac{A_+(0)}{A_-(0)}\,e^{2bq\tau}.
-$$
+```
 
 Equality returns exactly at $b=0$. $\square$
 

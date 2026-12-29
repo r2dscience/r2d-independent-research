@@ -59,22 +59,22 @@ At $n=p^k$ the new reading contributes one further factor $p$. Otherwise its pri
 
 In the geometry proposed by [Christopher Deninger](https://ems.press/content/book-chapter-files/27103?nt=1), a prime $p$ has a periodic orbit of length $\ln p$. In [Paper I](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex#L2476-L2483), the time coordinate can return after one turn while an attached arithmetic label still differs. I begin at the level of the rational numbers, where the label is trivial.
 
-The $k$th return occurs at $k\ln p$. Its weight is still $\ln p$. R²D distinguishes the multiplicity of the whole chain from that of one step. The same distinction appears when we take the logarithmic derivative of the Euler product,
+Return number $k$ occurs at $k\ln p$. Its weight is still $\ln p$. R²D distinguishes the multiplicity of the whole chain from that of one step. The same distinction appears when we take the logarithmic derivative of the Euler product,
 
-$$
+```math
 -\frac{\zeta'(s)}{\zeta(s)}
 =\sum_p\sum_{k\ge1}(\ln p)\,p^{-ks}
 =\sum_{n\ge2}\Lambda(n)n^{-s},\qquad \Re s>1.
-$$
+```
 
 ### Three length measurements
 
 A profile $h(t)$ prescribes how much vanishing to require along different translates of a diagonal. Use a nonnegative smooth function of compact support. Its two masses and transform are
 
-$$
+```math
 \mu(h)=\int h(t)\,dt,\qquad \nu(h)=\int e^t h(t)\,dt,\qquad
 P_h(s)=\int e^{st}h(t)\,dt.
-$$
+```
 
 Choose the first pole bound to be $\mu(h)$ so that the first adjusted width is zero. [Paper I’s two-axis theorem](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex#L477-L515) then gives the first cohomology length
 
@@ -92,10 +92,10 @@ $$
 
 This removes the two individual responses from the joint calculation, with the pole terms included. The [off-diagonal energy identity](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex#L2141-L2189) expresses $B$ as a sum of displacement contributions. At the real place the contribution is
 
-$$
+```math
 B_\infty(f,g)=\iint \frac{e^t f(t)\,g(t+u)}{1-e^{-2u}}\,dt\,du
 \quad\text{when the support of }g\text{ lies strictly to the right of }f.
-$$
+```
 
 Here $u>0$. The denominator comes from adding the two real-place densities. **The zero in my opening example refers to what remains after subtracting this integral.** Each individual length can be positive.
 
@@ -105,10 +105,10 @@ Here $u>0$. The denominator comes from adding the two real-place densities. **Th
 
 Choose integers $1\le a<b$. Let $w$ be a nonzero, nonnegative, smooth window supported in an interval of length $L$. Set
 
-$$
+```math
 w_a(t)=w(t-\ln a),\quad w_b(t)=w(t-\ln b),
 \qquad V=\int e^t w(t)^2\,dt .
-$$
+```
 
 Choose $L$ so that $L<\ln(b/a)$ and the only possible integer in the open interval $((b/a)e^{-L},(b/a)e^L)$ is $b/a$ itself. If $b/a$ is nonintegral the interval must contain none. Such windows exist. This choice uses the two positions alone.
 
@@ -125,10 +125,10 @@ $$
 
 **Proof.** At positive displacement $j\ln p$, Paper I assigns mass $\ln p$. Thus the finite part is
 
-$$
+```math
 \sum_{p}\sum_{j\ge1}(\ln p)
 \int e^t w(t-\ln a)\,w(t+j\ln p-\ln b)\,dt .
-$$
+```
 
 The support condition excludes every term except a possible $p^j=b/a$. In that term the two windows agree exactly. Substitution of $t=v+\ln a$ gives $aV$. This proves the formula. $\square$
 
@@ -165,10 +165,10 @@ The pole contribution is $(a+b)\mu(w)\nu(w)$. I subtracted the mixed term and th
 
 From four to sixteen the separation is $2\ln 2$. One elementary step still contributes $\ln 2$ per coarse answer. [Addendum 205, Theorem 205.1](https://github.com/r2dscience/r2d-canon-publication/blob/dfef32f5a0e8778f0b5b8cd9172479c09a8da19d/addenda/addendum-205-recursive-replacement-before-arithmetic-cancellation.md#L37-L67) gives a second way to see why that contribution disappears at twenty-four. Write $n=b/a$ for an integer ratio and $\mu_{\rm M}$ for the Möbius function. Then
 
-$$
+```math
 \frac{C(a,b)}{a}=\sum_{p\mid n,\ p\ \mathrm{prime}}(\ln p)
 \sum_{\substack{d\mid n\\p\nmid d}}\mu_{\rm M}(d).
-$$
+```
 
 Retain $p$. Each other prime gives a way to pair the squarefree divisors in the inner sum with opposite signs. For $n=4$ only $d=1$ remains. For $n=6$, retaining $p=2$ pairs $1$ with $3$. Retaining $p=3$ pairs $1$ with $2$. Both sums vanish.
 
@@ -203,9 +203,9 @@ $$
 
 [Paper I’s worked example](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex#L2772-L2805) places four labels at $t+i\ln p$, $i=0,1,2,3$, on one unramified orbit. Write $c=e^t\ln p$. The contact of distinct labels is $M_{ij}=cS_{ij}$. The paper sets self-contact to infinity. Its capped comparison of labels 2 and 1 gives, for $j=0,1,2,3$,
 
-$$
+```math
 \min(M_{21},M_{2j})=c\,(1,p,p,p)_j .
-$$
+```
 
 At $p=2$, the four charges are $c,2c,2c,2c$. Four unit weights cost $7c$. The $p^{\min(i,j)}$ here is a count. Its logarithm gives the shared entropy of [Theorem 203.4](https://github.com/r2dscience/r2d-canon-publication/blob/dfef32f5a0e8778f0b5b8cd9172479c09a8da19d/addenda/addendum-203-primes-before-arithmetic-entropy.md#L111-L143). The distinction matters. For $i<j$, it is $\ln(M_{ij}/c)$ that equals the shared entropy.
 
@@ -235,9 +235,9 @@ Thus transporting the label forward gives $g\phi$. Expressing the later mark $g$
 
 [OpenAI compares two windows](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/build/main.tex#L2245-L2260) on $(0,L)$ and $(\ln p,\ln p+L)$ with $0<L<\ln p$. Give them unit height and labels $g$ and $g'$. The contribution of the chosen place $w$ is
 
-$$
+```math
 \frac{\beta_w}{|G|}(\ln p)(e^L-1)\,\mathbf 1_{\{g'=g\phi\}}.
-$$
+```
 
 Here $\beta_w$ weights that place. Change only the second label. A positive contribution can disappear while both widths and the time separation stay fixed.
 
@@ -278,9 +278,9 @@ For four and six there are twelve admitted pairs. The twenty-four candidates fal
 
 For a positive rectangle $D$, [Paper II](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026/build/main.tex#L225-L264) assigns a finite abelian group $B$ a sheaf $W_D(B)$ of labels formed from partitions of unity, with the common background labels divided out. The assignment is exact in $B$ and its normalized length is $\lambda W_D(B)=\ln|B|$. This also equals the entropy of a uniform draw from $B$. The length requires no sampling assumption. Applying the construction to our sequence gives
 
-$$
+```math
 \lambda\!\left(\operatorname{coker}W_D(\pi)\right)=\ln g .
-$$
+```
 
 This is first cohomology of our two-term diagram in degrees zero and one. The equality uses the finite-coefficient construction directly. The complexes for the BSD formula impose many more conditions.
 
@@ -325,9 +325,9 @@ On the ordinary integers the map $x\mapsto2x$ misses the odd integers. Its coker
 
 In [Paper II](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-II-Comparison-to-Galois-cohomology-December-25-2026/build/main.tex#L590-L604) the authors consider $2-U$ on a synthetic reference lattice. The operator $U$ is a limit of shifts. Their map is invertible in every local realization and modulo every positive integer. Still, its cokernel has counting length
 
-$$
+```math
 \int_0^1\ln|2-e^{2\pi i t}|\,dt=\ln2.
-$$
+```
 
 The mean follows by writing the integrand as $\ln2+\operatorname{Re}\ln(1-e^{2\pi it}/2)$. Every nonconstant Fourier term integrates to zero. The paper supplies the substantive step identifying this mean with cokernel length.
 
@@ -412,7 +412,7 @@ For a complex the formula uses alternating signs. [Paper II gives an example](ht
 
 The Birch and Swinnerton-Dyer conjecture relates the behavior of an $L$-function near $s=1$ to arithmetic data of an abelian variety. Write the first nonzero term as $c(s-1)^r$. The conjecture specifies the exponent and the coefficient. The second question demands a more exact comparison.
 
-[Paper IV](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-IV-L-functions-of-abelian-varieties-December-25-2026/build/main.tex#L164-L205) gives a useful example. Omitting the Euler factor at a good prime $p$ for an elliptic curve over the rationals preserves the order $r$ but multiplies $c$ by $\#E(\mathbb F_p)/p$. A reading sufficient for the rank can fail for the coefficient.
+[Paper IV](https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-IV-L-functions-of-abelian-varieties-December-25-2026/build/main.tex#L164-L205) gives a useful example. Omitting the Euler factor at a good prime $p$ for an elliptic curve over the rationals preserves the order $r$ but multiplies $c$ by $`\#E(\mathbb F_p)/p`$. A reading sufficient for the rank can fail for the coefficient.
 
 ### Why one map must work everywhere
 

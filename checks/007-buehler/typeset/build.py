@@ -13,6 +13,8 @@ def conv(md):
     x=subprocess.run(['pandoc','--wrap=none','-f','markdown','-t','latex'],input=md,text=True,check=True,capture_output=True).stdout
     return re.sub(r'\\label\{[^}]+\}', '',x).strip()
 md=Path('evaluations/007-buehler.md').read_text()
+# The Pandoc Markdown reader expects dollar-delimited display equations.
+md=re.sub(r'(?ms)^```math\n(.*?)\n```$', lambda m: '$$\n'+m[1]+'\n$$', md)
 toc=[]
 sizes=[(12.8,16.8),(12.45,16.1),(12.9,16.9),(12.2,15.9),(12.6,16.6),(12.6,16.55),(12.25,15.75),(12.65,16.5)]
 for i,page in enumerate(md.split('<!-- page -->')):
